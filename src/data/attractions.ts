@@ -3,6 +3,10 @@ import listings from './attractions.json';
 export interface AttractionCopy {
   description: string;
   context: string;
+  tagline: string;
+  visitNotice: string;
+  visitorQuestion: string;
+  visitorAnswer: string;
   history: string;
   features: string;
   routeEnd: string;
@@ -23,6 +27,7 @@ export interface Attraction {
   address: string;
   far: boolean;
   source?: string;
+  hoursSource?: string;
   googleMaps?: {
     cid: string;
     placeId?: string;

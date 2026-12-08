@@ -32,11 +32,26 @@ const photo = place.photo;
 const source = place.source ?? photo?.source ?? 'https://turismo.cordoba.gob.ar/que-hacer-en-cordoba-capital/atractivos/';
 const districtStops = ATTRACTIONS.filter((other) => other.district === place.district);
 const position = districtStops.indexOf(place);
-const nearby = [
+const nearbyOutsideDistrict: Record<string, string[]> = {
+  'paseo-artes': ['la-canada', 'observatorio-cordoba', 'paseo-buen-pastor'],
+  'observatorio-cordoba': ['paseo-artes', 'la-canada', 'plaza-intendencia'],
+  'jardin-botanico': ['parque-kempes', 'estadio-kempes', 'parque-las-heras'],
+};
+const nearby = nearbyOutsideDistrict[place.slug]
+  ? ATTRACTIONS.filter((other) => nearbyOutsideDistrict[place.slug].includes(other.slug))
+  : [
   ...districtStops.slice(position + 1),
   ...districtStops.slice(0, position).reverse(),
 ].slice(0, 4);
 const description = content.description;
+const hoursSource = place.hoursSource ?? source;
+const lodging = place.far
+  ? select('Elegí una base en Alberdi si además vas a recorrer Plaza Colón. Si tu prioridad es este sector del oeste, elegí un alojamiento con acceso sencillo a tu transporte de ida y vuelta y guardá el punto de recogida antes de salir.', 'Stay in Alberdi if Plaza Colón is also on your itinerary. If this western district is your priority, choose lodging with easy access to your transport in both directions and save your pickup point before leaving.')
+  : place.district === 'Nueva Córdoba'
+    ? select('Buscá alojamiento en Nueva Córdoba, cerca de Hipólito Yrigoyen o Plaza España, para enlazar el Buen Pastor, los museos y Parque Sarmiento a pie.', 'Look for lodging in Nueva Córdoba near Hipólito Yrigoyen or Plaza España to link Buen Pastor, the museums and Parque Sarmiento on foot.')
+    : ['Güemes', 'Observatorio'].includes(place.district)
+      ? select('Güemes sirve de base para combinar la visita con los pasajes de artesanías y las comidas. Si volvés después de una actividad nocturna, elegí alojamiento con un acceso claro desde Bulevar San Juan.', 'Güemes is a convenient base for combining this visit with craft lanes and meals. If returning after an evening event, choose lodging with a straightforward approach from Bulevar San Juan.')
+      : select('Buscá alojamiento en el Centro si tu recorrido incluye Plaza San Martín o la Manzana Jesuítica. Elegí Alberdi si querés empezar o cerrar el día en Plaza Colón.', 'Stay downtown if Plaza San Martín or the Jesuit Block is on your itinerary. Choose Alberdi if you want to begin or end the day at Plaza Colón.');
 
 const faqs = [
   { question: select('¿Dónde empiezo la visita?', 'Where should I start the visit?'), answer: content.walk },
@@ -45,6 +60,8 @@ const faqs = [
   { question: select('¿Hay que pagar entrada?', 'Do I need a ticket?'), answer: content.admission },
   { question: select('¿Dónde conviene detenerse para una foto?', 'Where should I stop for a photo?'), answer: content.photoTip },
   { question: select('¿Cómo aprovecho una visita corta?', 'How should I plan a short visit?'), answer: content.visitTip },
+  { question: content.visitorQuestion, answer: content.visitorAnswer },
+  { question: select('¿En qué zona conviene alojarse?', 'Where should I stay for this visit?'), answer: lodging },
 ];
 const site = Astro.site ?? new URL('https://plazacolonarg.com');
 const pageUrl = new URL(attractionPath(place.slug, locale), site).href;
@@ -80,49 +97,78 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
         <span aria-current="page">{place.name}</span>
       </nav>
       <h1>{place.name}</h1>
-      <p class="lead">{content.context}</p>
+      <p class="lead">{content.tagline}</p>
       <p>{district} · {content.hours}</p>
       {rating && <p><a href={map}>Google Maps · <strong>{score} / 5</strong> · {reviews} {reviewLabel}</a></p>}
       <a class="button button-bronze" href={map}>{select('Ubicación en Google Maps', 'Location on Google Maps')}</a>
+
+      <section id="explorar">
+        <h2>{select(`Explorá ${place.name}`, `Explore ${place.name}`)}</h2>
+        <p>{content.context}</p>
+        {photo && <figure class="attraction-photo">
+          <img src={photo.src} alt={place.name} width={photo.width} height={photo.height} fetchpriority="high" />
+          <figcaption><a href={photo.source}>{select('Fuente de la fotografía', 'Photograph source')}</a></figcaption>
+        </figure>}
+      </section>
+      <section id="consejos">
+        <h2>{select('Consejos de visita', 'Planning your visit')}</h2>
+        <p>{content.visitTip}</p>
+      </section>
+      <section id="caracteristicas">
+        <h2>{select('Qué observar', 'What to look for')}</h2>
+        <p>{content.features}</p>
+      </section>
       <section id="gestion" class="attraction-management">
         <h2>{select(`Sobre ${place.name}`, `About ${place.name}`)}</h2>
         <p><strong>{select('Gestión del lugar', 'Managed by')}</strong> · {content.operator}</p>
-        <p>{content.history}</p>
         <p><a href={source}>{select('Fuente e información de visita', 'Source and visitor information')}</a></p>
       </section>
-      {photo && <figure class="attraction-photo">
-        <img src={photo.src} alt={place.name} width={photo.width} height={photo.height} fetchpriority="high" />
-        <figcaption><a href={photo.source}>{select('Fuente de la fotografía', 'Photograph source')}</a></figcaption>
-      </figure>}
-      <section>
+      <section id="datos">
         <h2>{select('Datos de visita', 'Visit information')}</h2>
-        <dl class="topic-facts">
-          <div><dt>{select('Dirección', 'Address')}</dt><dd>{place.address}, Córdoba</dd></div>
-          <div><dt>{select('Barrio o sector', 'District')}</dt><dd>{district}</dd></div>
-          <div><dt>{select('Horarios', 'Hours')}</dt><dd>{content.hours} <a href={source}>{select('Información del lugar', 'Visitor information')}</a></dd></div>
-          <div><dt>{select('Entrada', 'Admission')}</dt><dd>{content.admission}</dd></div>
-        </dl>
+        <table class="visit-facts" aria-label={select('Ficha del lugar', 'Attraction facts')}>
+          <tbody>
+            <tr><th scope="row">{select('Tipo de lugar', 'Type of attraction')}</th><td>{content.tagline}</td></tr>
+            <tr><th scope="row">{select('Dirección', 'Address')}</th><td>{place.address}, Córdoba</td></tr>
+            <tr><th scope="row">{select('Barrio o sector', 'District')}</th><td>{district}</td></tr>
+            <tr><th scope="row">{select('Gestión', 'Managed by')}</th><td>{content.operator}</td></tr>
+            <tr><th scope="row">{select('Horarios', 'Hours')}</th><td><a href="#horarios">{content.hours}</a></td></tr>
+            <tr><th scope="row">{select('Entrada', 'Admission')}</th><td><a href="#entradas">{content.admission}</a></td></tr>
+          </tbody>
+        </table>
       </section>
-      <section>
+      <section id="horarios">
+        <h2>{select('Horarios de apertura', 'Opening hours')}</h2>
+        <p>{content.hours}</p>
+        <p><a href={hoursSource}>{select('Información del lugar', 'Visitor information')}</a></p>
+      </section>
+      <section id="entradas">
+        <h2>{select('Entradas y precios', 'Admission and prices')}</h2>
+        <p>{content.admission}</p>
+      </section>
+      <section id="transporte">
         <h2>{select('Cómo llegar desde Plaza Colón', 'Getting here from Plaza Colón')}</h2>
         <p>{content.transport}</p>
         <p><a href={directions}>{select('Abrir el trayecto desde Alberdi', 'Open directions from Alberdi')}</a></p>
       </section>
-      <section>
-        <h2>{select('Qué observar', 'What to look for')}</h2>
-        <p>{content.features}</p>
+      <section id="historia">
+        <h2>{select('Historia y patrimonio', 'History and heritage')}</h2>
+        <p>{content.history}</p>
       </section>
-      <section>
-        <h2>{select('Consejos de visita', 'Planning your visit')}</h2>
-        <p>{content.visitTip}</p>
-      </section>
-      <section>
+      <section id="recorrido">
         <h2>{select('Recorrido a pie', 'Walking route')}</h2>
         <ol><li>{content.walk}</li><li>{content.routeEnd}</li></ol>
       </section>
-      <section>
+      <section id="avisos">
+        <h2>{select('Antes de la visita', 'Before your visit')}</h2>
+        <p>{content.visitNotice}</p>
+      </section>
+      <section id="fotos">
         <h2>{select('Dónde hacer fotos', 'Photo locations')}</h2>
         <p>{content.photoTip}</p>
+      </section>
+      <section id="alojamiento">
+        <h2>{select('Dónde alojarse', 'Where to stay')}</h2>
+        <p>{lodging}</p>
       </section>
       <section>
         <h2>{select('Opiniones de visitantes', 'Visitor reviews')}</h2>
@@ -137,7 +183,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
         <div class="faq-list">{faqs.map(({ question, answer }) => <details><summary>{question}</summary><p>{answer}</p></details>)}</div>
       </section>
       <section class="related-topics">
-        <h2>{select('Otras paradas cerca', 'Other nearby stops')}</h2>
+        <h2>{select('Más guías de los alrededores', 'More nearby guides')}</h2>
         <ul>
           {nearby.map((other) => <li><a href={attractionPath(other.slug, locale)}>{other.name}</a></li>)}
           {heritageRouteStops.has(place.slug) && <li><a href={heritageRoutePath(locale)}>{select('Ruta de medio día de Plaza Colón a la Manzana Jesuítica', 'Half-day walk from Plaza Colón to the Jesuit Block')}</a></li>}
@@ -155,6 +201,8 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
   <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 </BaseLayout>
 <style>
+  .visit-facts { width: 100%; border-collapse: collapse; }
+  .visit-facts th, .visit-facts td { padding: .6rem .5rem; border-bottom: 1px solid #ddd3c5; text-align: start; vertical-align: top; }
   .attraction-management { border-inline-start: 3px solid #ad8251; padding: .25rem 0 .25rem 1.25rem; }
   .attraction-photo { margin: 1.75rem 0; }
   .attraction-photo img { width: 100%; height: auto; max-height: 36rem; object-fit: contain; }
