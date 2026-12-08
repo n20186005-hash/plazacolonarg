@@ -1,4 +1,5 @@
 ---
+import { TOPIC_PLACES } from '../data/topic-places';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 import SiteFooter from './SiteFooter.astro';
@@ -12,6 +13,9 @@ const site = Astro.site ?? new URL('https://plazacolonarg.com');
 const url = new URL(Astro.url.pathname, site);
 const canonical = url.href;
 const categoryLabel = CATEGORY_LABELS[topic.category];
+const place = TOPIC_PLACES[topic.slug];
+const destination = place ? `${place.name}, ${place.address}, Córdoba, Argentina` : '';
+const map = place?.rating ? place.source : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -22,7 +26,12 @@ const jsonLd = {
   description: topic.metaDescription,
   inLanguage: 'es-AR',
   isPartOf: { '@type': 'WebSite', '@id': new URL('/#website', site).href },
-  about: {
+  about: place && !place.rating ? {
+    '@type': 'Place',
+    name: place.name,
+    address: place.address + ', Córdoba, Argentina',
+    hasMap: map,
+  } : {
     '@type': ['TouristAttraction', 'LandmarksOrHistoricalBuildings', 'Place'],
     '@id': new URL('/#attraction', site).href,
   },
@@ -44,7 +53,7 @@ const jsonLd = {
   enHreflang={false}
 >
   <div id="top"></div>
-  <SiteHeader locale="es" />
+  <SiteHeader locale="es" alternateHref="/en/" />
   <main id="content" class="visitor-guide">
     <article class="section-wrap topic-page">
       <nav class="breadcrumb" aria-label="Ruta de navegación">
@@ -58,6 +67,22 @@ const jsonLd = {
       <p class="category-badge">{categoryLabel}</p>
       <h1>{topic.title}</h1>
       <p class="lead">{topic.lead}</p>
+      {place?.photo && <p><img src={place.photo} alt={place.name} width="760" loading="lazy" style="max-width:100%;height:auto" /> <a href={place.source}>Fuente de la fotografía</a></p>}
+      {place && (
+        <section>
+          <h2>Datos de visita</h2>
+          <dl class="topic-facts">
+            <div><dt>Ubicación</dt><dd>{place.address}, Córdoba</dd></div>
+            {place.operator && <div><dt>Gestión</dt><dd>{place.operator}</dd></div>}
+            {place.hours && <div><dt>Horarios</dt><dd>{place.hours}</dd></div>}
+            {place.admission && <div><dt>Entrada</dt><dd>{place.admission}</dd></div>}
+            {place.rating && <div><dt>Valoración</dt><dd>{place.rating}</dd></div>}
+          </dl>
+          <h3>Cómo llegar</h3>
+          <p>{place.transport}</p>
+          <p><a href={map}>Ubicación y reseñas en Google Maps</a> · <a href={place.source}>Información del lugar</a></p>
+        </section>
+      )}
 
       {
         topic.facts && (
@@ -104,6 +129,7 @@ const jsonLd = {
 
       <section class="related-topics">
         <h2>Temas relacionados</h2>
+        <p><a href="/#atractivos-cordoba">Más lugares para visitar desde Plaza Colón</a></p>
         <ul>
           {topic.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}
         </ul>
@@ -121,5 +147,5 @@ const jsonLd = {
     </article>
   </main>
   <SiteFooter locale="es" />
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
 </BaseLayout>

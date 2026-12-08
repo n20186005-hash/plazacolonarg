@@ -1,15 +1,19 @@
 ---
 import TopicPage from '../../components/TopicPage.astro';
-import { TOPICS } from '../../lib/topics';
+import AttractionPage from '../../components/AttractionPage.astro';
+import { ATTRACTIONS, type Attraction } from '../../data/attractions';
+import { TOPICS, type Topic } from '../../lib/topics';
 
-export async function getStaticPaths() {
-  return TOPICS.map((t) => ({
-    params: { category: t.category, slug: t.slug },
-    props: { topic: t },
-  }));
+export const prerender = true;
+export function getStaticPaths() {
+  return [
+    ...TOPICS.map((topic) => ({ params: { category: topic.category, slug: topic.slug }, props: { topic } })),
+    ...ATTRACTIONS.map((place) => ({ params: { category: 'alrededores', slug: place.slug }, props: { place } })),
+  ];
 }
 
-const { topic } = Astro.props;
+const { topic, place } = Astro.props as { topic?: Topic; place?: Attraction };
 ---
 
-<TopicPage topic={topic} />
+{place && <AttractionPage place={place} locale="es" />}
+{topic && <TopicPage topic={topic} />}

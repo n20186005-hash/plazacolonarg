@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 import SiteFooter from './SiteFooter.astro';
+import AttractionLinks from './AttractionLinks.astro';
 import TopicLinks from './TopicLinks.astro';
 import WeatherSection from './WeatherSection.astro';
 interface Props { locale: 'es' | 'en'; }
@@ -60,6 +61,7 @@ const faqItems = t.faq.map(([question,answer]) => ({question,answer}));
     <section id={ids.services} class="section-wrap"><h2>{t.servicesTitle}</h2><div class="guide-cards">{t.services.map(([title,text]) => <article class="guide-card"><h3>{title}</h3><p>{text}</p></article>)}</div></section>
     <section id={ids.nearby} class="section-wrap"><h2>{t.nearbyTitle}</h2><p>{t.nearbyIntro}</p><div class="guide-cards">{t.nearby.map(([title,text]) => <article class="guide-card"><h3>{title}</h3><p>{text}</p><a class="inline-link" href={source}>{en ? 'Municipal neighbourhood account' : 'Relato barrial municipal'} ↗</a></article>)}</div></section>
     <TopicLinks locale={locale} />
+    <AttractionLinks locale={locale} />
     <section id="map" class="map-section"><div class="map-copy"><p class="eyebrow light">{t.map}</p><h2>Plaza Colón<br /><em>Córdoba, Argentina</em></h2><p>Av. Colón · X5000EPZ<br />Alberdi · Córdoba</p><a class="button button-bronze" href="https://maps.app.goo.gl/VFVHXX42gPEcgbg76">{en ? 'Open Google Maps' : 'Abrir Google Maps'}</a></div><iframe title={en ? 'Map of Plaza Colón in Córdoba, Argentina' : 'Mapa de Plaza Colón en Córdoba, Argentina'} src="https://www.google.com/maps?q=Plaza+Col%C3%B3n+C%C3%B3rdoba+Argentina&output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></section>
     <section id="faq" class="section-wrap"><h2>{t.faqTitle}</h2><div class="faq-list">{t.faq.map(([question,answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
     <section id="sources" class="section-wrap"><h2>{t.sourceTitle}</h2><p>{t.sourceText}</p><ul><li><a href={source}>{en ? 'Córdoba municipal tourism: Plaza Colón' : 'Turismo municipal de Córdoba: Plaza Colón'}</a></li><li><a href="https://turismo.cordoba.gob.ar/tres-plazas-de-tradicionales-barrios-de-cordoba-con-mucha-historia/">{en ? 'Municipal account of three neighbourhood squares' : 'Relato municipal sobre tres plazas barriales'}</a></li><li><a href="https://maps.app.goo.gl/VFVHXX42gPEcgbg76">Google Maps · 22/10/2026 · {en ? 'third-party rating snapshot' : 'referencia de valoración externa'}</a></li></ul></section>

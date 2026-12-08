@@ -1,11 +1,11 @@
 ---
 /** Design reminder — Herbario de hierro: heritage seal, botanical restraint, and calm editorial navigation. */
-interface Props { locale: 'es' | 'en'; }
-const { locale } = Astro.props;
+interface Props { locale: 'es' | 'en'; alternateHref?: string; }
+const { locale, alternateHref } = Astro.props;
 const en = locale === 'en';
 const home = en ? '/en/' : '/';
 const current = Astro.url.pathname;
-const alternate = en ? current.slice(3) || '/' : '/en' + current;
+const alternate = alternateHref ?? (en ? current.slice(3) || '/' : '/en' + current);
 const nav = en
   ? [['#history', 'History'], ['#visit', 'Visit'], ['#weather', 'Weather'], ['#transport', 'Getting here'], ['#services', 'Services'], ['#nearby', 'Nearby'], ['#faq', 'FAQ']]
   : [['#historia', 'Historia'], ['#visita', 'Visita'], ['#weather', 'Clima'], ['#transporte', 'Cómo llegar'], ['#servicios', 'Servicios'], ['#alrededores', 'Alrededores'], ['#temas', 'Temas'], ['#faq', 'Preguntas']];

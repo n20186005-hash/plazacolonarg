@@ -9,7 +9,7 @@ const configuredSite = process.env.SITE_URL?.trim() || 'https://plazacolonarg.co
 export default defineConfig({
   site: configuredSite,
   output: 'server',
-  adapter: cloudflare({ imageService: 'passthrough' }),
+  adapter: cloudflare({ imageService: 'passthrough', prerenderEnvironment: 'node' }),
   session: false,
   integrations: [sitemap({ filter: (page) => !new URL(page).pathname.includes('/404') })],
   trailingSlash: 'always',

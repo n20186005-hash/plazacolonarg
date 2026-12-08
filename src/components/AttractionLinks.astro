@@ -1,0 +1,22 @@
+---
+import { ATTRACTIONS, attractionPath } from '../data/attractions';
+interface Props { locale: 'es' | 'en'; }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const districts = [...new Set(ATTRACTIONS.map((place) => place.district))];
+---
+<section class="section-wrap" id="atractivos-cordoba">
+  <h2>{en ? 'Places to visit from Plaza Colón' : 'Qué visitar desde Plaza Colón'}</h2>
+  <div class="topic-groups">
+    {districts.map((district) => (
+      <div class="topic-group">
+        <h3>{en ? ({ Centro: 'Downtown', 'Centro Histórico': 'Historic center', 'Zona noroeste': 'Northwest Córdoba' }[district] ?? district) : district}</h3>
+        <ul>
+          {ATTRACTIONS.filter((place) => place.district === district).map((place) => (
+            <li><a href={attractionPath(place.slug, locale)}>{place.name}</a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>

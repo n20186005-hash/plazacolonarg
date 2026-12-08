@@ -1,0 +1,30 @@
+import listings from './attractions.json';
+
+export interface AttractionCopy {
+  description: string;
+  context: string;
+  walk: string;
+  operator: string;
+  hours: string;
+  admission: string;
+  transport: string;
+  photoTip: string;
+}
+
+export interface Attraction {
+  slug: string;
+  name: string;
+  district: string;
+  address: string;
+  far: boolean;
+  source?: string;
+  photo?: { src: string; source: string; width: number; height: number };
+  es: AttractionCopy;
+  en: AttractionCopy;
+}
+
+export const ATTRACTIONS: Attraction[] = listings;
+
+export function attractionPath(slug: string, locale: 'es' | 'en') {
+  return `${locale === 'en' ? '/en' : ''}/alrededores/${slug}/`;
+}
