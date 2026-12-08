@@ -3,7 +3,7 @@
     "slug": "paseo-sobremonte",
     "name": "Paseo Sobremonte",
     "district": "Centro",
-    "address": "Av. Duarte Quirós y Marcelo T. de Alvear",
+    "address": "Caseros y General Simón Bolívar",
     "far": false,
     "source": "https://turismo.cordoba.gob.ar/supermanzana-de-la-intendencia/",
     "photo": {
@@ -19,8 +19,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Paseo público de acceso libre.",
       "admission": "Gratis.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Av. Duarte Quirós y Marcelo T. de Alvear. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Duarte Quirós."
+      "transport": "Desde el puente de Caseros sobre La Cañada, avanzá hacia Bolívar y entrá por la esquina del paseo.",
+      "photoTip": "Buscá el extremo del estanque que deja Tribunales de fondo; el reflejo pide una toma baja.",
+      "history": "La antigua Alameda del Marqués de Sobremonte introdujo un paseo público arbolado en la Córdoba de fines del siglo XVIII.",
+      "features": "El agua organiza el paseo y encuadra el Palacio de Justicia al otro lado.",
+      "routeEnd": "Bordeá primero el estanque y salí por Caseros para cruzar hacia la Intendencia.",
+      "visitTip": "Reservá 20–30 minutos para el estanque y las dos vistas del palacio."
     },
     "en": {
       "description": "Paseo Sobremonte in Córdoba, Argentina. The pond and steps recall the old public promenade of the Marquis of Sobremonte.",
@@ -29,8 +33,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Public promenade with open access.",
       "admission": "Free.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Av. Duarte Quirós y Marcelo T. de Alvear. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Av. Duarte Quirós."
+      "transport": "From the Caseros bridge over La Cañada, walk toward Bolívar and enter at the promenade corner.",
+      "photoTip": "Use the end of the pond with the courthouse behind it and shoot low for the reflection.",
+      "history": "The Marquis of Sobremonte's old Alameda gave late-eighteenth-century Córdoba a tree-lined public promenade.",
+      "features": "The water organizes the promenade and frames the courthouse beyond it.",
+      "routeEnd": "Circle the pond first and leave via Caseros to cross toward Plaza de la Intendencia.",
+      "visitTip": "Allow 20–30 minutes for the pond and the two views of the courthouse."
     }
   },
   {
@@ -53,8 +61,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Espacio público de acceso libre.",
       "admission": "Gratis.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Caseros y General Simón Bolívar. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Caseros."
+      "transport": "Usá el puente de Caseros y el cruce señalizado de Bolívar para acceder a la explanada.",
+      "photoTip": "Desde el borde de la explanada, encuadrá el memorial con espacio alrededor y Tribunales al fondo.",
+      "history": "La plaza, creada en 1983, pasó a formar parte de la Supermanzana de la Intendencia junto con los edificios cívicos vecinos.",
+      "features": "Contrastá la explanada contemporánea y el memorial de Malvinas con la fachada monumental de Tribunales.",
+      "routeEnd": "Cruzá desde el costado de Bolívar hasta el memorial y seguí por Caseros hacia el casco histórico.",
+      "visitTip": "Con 15–20 minutos alcanza para la explanada y el memorial; sumá Sobremonte si querés una pausa al agua."
     },
     "en": {
       "description": "Plaza de la Intendencia in Córdoba, Argentina. The open square looks toward the courthouse and links La Cañada with downtown.",
@@ -63,9 +75,14 @@
       "operator": "Municipality of Córdoba",
       "hours": "Public square with open access.",
       "admission": "Free.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Caseros y General Simón Bolívar. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Caseros."
-    }
+      "transport": "Use the Caseros bridge and the marked Bolívar crossing to reach the plaza.",
+      "photoTip": "From the open square's edge, leave space around the memorial with the courthouse behind it.",
+      "history": "Created in 1983, the square became part of the Intendencia pedestrian district alongside nearby civic buildings.",
+      "features": "Compare the contemporary plaza and Malvinas memorial with the monumental courthouse frontage.",
+      "routeEnd": "Cross from the Bolívar side to the memorial and continue along Caseros toward the historic center.",
+      "visitTip": "Allow 15–20 minutes for the plaza and memorial; add Sobremonte for a break by the water."
+    },
+    "mapName": "Plaza de la Intendencia Héroes de Malvinas"
   },
   {
     "slug": "palacio-justicia",
@@ -87,8 +104,12 @@
       "operator": "Poder Judicial de Córdoba",
       "hours": "Fachada visible desde la vía pública.",
       "admission": "La visita exterior es gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Caseros 551. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Caseros 551."
+      "transport": "Desde Caseros y Bolívar seguí por la vereda hasta el 551. Ubicá el frente desde la plaza antes de acercarte.",
+      "photoTip": "Usá la explanada opuesta para incluir la fachada completa y la escalinata sin bajar a la calzada.",
+      "history": "Tribunales I, inaugurado en la década de 1930, consolidó el frente institucional del Paseo Sobremonte.",
+      "features": "La escalinata, el ritmo de las columnas y la simetría de la fachada se aprecian desde Caseros.",
+      "routeEnd": "Empezá con la vista frontal desde la plaza; después cambiá a una vista oblicua desde Bolívar.",
+      "visitTip": "Planificá 10–15 minutos para el exterior. El acceso al edificio responde a la actividad judicial."
     },
     "en": {
       "description": "Palacio de Justicia I in Córdoba, Argentina. The monumental front faces the square and anchors the view along Caseros.",
@@ -97,8 +118,12 @@
       "operator": "Judiciary of Córdoba",
       "hours": "The façade is visible from the street.",
       "admission": "The exterior is free to view.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Caseros 551. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Caseros 551."
+      "transport": "From Caseros and Bolívar, follow the sidewalk to number 551. Locate the frontage from the square before approaching.",
+      "photoTip": "Use the plaza opposite to fit the full façade and stairs in the frame from the sidewalk.",
+      "history": "Tribunales I opened in the 1930s and established the civic frontage of Paseo Sobremonte.",
+      "features": "The steps, rows of columns and symmetrical frontage read clearly from Caseros.",
+      "routeEnd": "Begin with a head-on view from the square, then move to Bolívar for an angled view.",
+      "visitTip": "Allow 10–15 minutes for the exterior. Building access follows court operations."
     }
   },
   {
@@ -107,7 +132,7 @@
     "district": "Centro",
     "address": "Marcelo T. de Alvear y Caseros",
     "far": false,
-    "source": "https://turismo.cordoba.gob.ar/supermanzana-de-la-intendencia/",
+    "source": "https://turismo.cordoba.gob.ar/la-canada/",
     "photo": {
       "src": "/images/alrededores/la-canada.webp",
       "source": "https://turismo.cordoba.gob.ar/la-canada/",
@@ -121,8 +146,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Paseo exterior por veredas públicas.",
       "admission": "Gratis.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Marcelo T. de Alvear y Caseros. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Marcelo T. de Alvear."
+      "transport": "Desde Alberdi seguí avenida Colón hasta el cauce y doblá al sur por la vereda de Marcelo T. de Alvear.",
+      "photoTip": "Desde Caseros, apuntá en diagonal a los muros y dejá que los árboles enmarquen el cauce.",
+      "history": "La canalización de La Cañada protegió al centro de las crecidas y dio forma a uno de sus corredores urbanos más reconocibles.",
+      "features": "Los muros de piedra, los puentes y el arbolado marcan el cambio de escala entre avenida Colón y Caseros.",
+      "routeEnd": "Compará el cauce desde el puente de Caseros y el de Bulevar San Juan sin bajar al canal.",
+      "visitTip": "Elegí el tramo Caseros–San Juan para una caminata corta y salí hacia Güemes por un cruce señalizado."
     },
     "en": {
       "description": "La Cañada in Córdoba, Argentina. Stone walls and bridges make the channel an open-air urban corridor.",
@@ -131,9 +160,14 @@
       "operator": "Municipality of Córdoba",
       "hours": "Outdoor walk on public sidewalks.",
       "admission": "Free.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Marcelo T. de Alvear y Caseros. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Marcelo T. de Alvear."
-    }
+      "transport": "From Alberdi, follow Avenida Colón to the channel and turn south onto the Marcelo T. de Alvear sidewalk.",
+      "photoTip": "At Caseros, angle the camera along the stone walls and let the trees frame the channel.",
+      "history": "Channeling La Cañada protected downtown from floods and created one of Córdoba's best-known urban corridors.",
+      "features": "Stone walls, bridges and trees show how the corridor changes between Avenida Colón and Caseros.",
+      "routeEnd": "Compare the channel from the Caseros and Bulevar San Juan bridges and stay at street level.",
+      "visitTip": "Choose the Caseros–San Juan segment for a short walk, then cross toward Güemes at a marked crossing."
+    },
+    "mapName": "La Cañada, puente de Caseros"
   },
   {
     "slug": "plaza-san-martin",
@@ -154,8 +188,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Plaza pública de acceso libre.",
       "admission": "Gratis.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Independencia y Rosario de Santa Fe. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Hacé una toma general desde el punto anterior y acercate después a los detalles que describe la guía."
+      "transport": "Entrá desde Independencia por Rosario de Santa Fe; desde Caseros, subí una cuadra por Independencia.",
+      "photoTip": "Desde el lado oriental, probá juntar el caballo y las torres de la Catedral en un mismo cuadro.",
+      "history": "La antigua Plaza Mayor ordenó el trazado colonial; el monumento ecuestre identifica hoy el centro cívico histórico.",
+      "features": "Desde el centro se leen juntos los arcos del Cabildo, las torres de la Catedral y el monumento a San Martín.",
+      "routeEnd": "Rodeá el monumento y terminá junto a la recova del Cabildo y el pasaje Santa Catalina.",
+      "visitTip": "Guardá 20 minutos para la plaza; si el Cabildo abre, reservá más tiempo para su museo."
     },
     "en": {
       "description": "Plaza San Martín in Córdoba, Argentina. The square brings the equestrian monument, Cathedral and Cabildo together in one civic space.",
@@ -164,9 +202,14 @@
       "operator": "Municipality of Córdoba",
       "hours": "Public square with open access.",
       "admission": "Free.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Independencia y Rosario de Santa Fe. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "Take a wide shot from that spot first, then move closer to the details described in this guide."
-    }
+      "transport": "Enter at Independencia and Rosario de Santa Fe; from Caseros, go a block north on Independencia.",
+      "photoTip": "From the eastern side, frame the horse and cathedral towers together.",
+      "history": "The former Plaza Mayor anchored the colonial street plan; the equestrian monument now marks the historic civic center.",
+      "features": "From the middle, the Cabildo arcades, cathedral towers and San Martín monument sit in one view.",
+      "routeEnd": "Circle the monument and finish at the Cabildo arcade and Pasaje Santa Catalina.",
+      "visitTip": "Save 20 minutes for the square; if the Cabildo is open, allow extra time for the museum."
+    },
+    "source": "https://turismo.cordoba.gob.ar/circuito-centro-historico/"
   },
   {
     "slug": "catedral-cordoba",
@@ -187,8 +230,12 @@
       "operator": "Arquidiócesis de Córdoba",
       "hours": "Organizá la visita al interior alrededor de los oficios religiosos.",
       "admission": "El paseo por el atrio es gratuito.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Independencia 80. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Hacé una toma general desde el punto anterior y acercate después a los detalles que describe la guía."
+      "transport": "Entrá al atrio por Independencia 80, frente a Plaza San Martín.",
+      "photoTip": "En el borde de la plaza entran las dos torres; el pasaje da una segunda perspectiva más cerrada.",
+      "history": "La catedral se construyó en etapas durante la época colonial; su cúpula y sus torres muestran esa formación gradual.",
+      "features": "Compará el pórtico exterior con la cúpula y, si está abierto, levantá la vista hacia las pinturas de la nave.",
+      "routeEnd": "Mirá primero la fachada desde la plaza y rodeá después por el pasaje Santa Catalina para ver el perfil lateral.",
+      "visitTip": "Durante un oficio, quedate en el atrio o volvé entre celebraciones para mirar la nave con calma."
     },
     "en": {
       "description": "Catedral de Córdoba in Córdoba, Argentina. The portal, towers and dome reveal different stages in the church's construction.",
@@ -197,9 +244,14 @@
       "operator": "Archdiocese of Córdoba",
       "hours": "Plan an interior visit around religious services.",
       "admission": "The forecourt is free to visit.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Independencia 80. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "Take a wide shot from that spot first, then move closer to the details described in this guide."
-    }
+      "transport": "Enter the forecourt at Independencia 80, facing Plaza San Martín.",
+      "photoTip": "Both towers fit from the square edge; the passage offers a tighter second angle.",
+      "history": "The cathedral was built in stages during the colonial period; the dome and towers show that gradual development.",
+      "features": "Compare the portico with the dome and, when inside, look up at the nave paintings.",
+      "routeEnd": "View the façade from the square first and then take Pasaje Santa Catalina for the side elevation.",
+      "visitTip": "During a service, stay in the forecourt or return between services to see the nave."
+    },
+    "source": "https://turismo.cordoba.gob.ar/iglesia-catedral/"
   },
   {
     "slug": "cabildo-cordoba",
@@ -221,8 +273,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "El Museo de la Ciudad anuncia visitas para turistas a las 12:00 y 16:00, con cupo por orden de llegada.",
       "admission": "Entrada libre y gratuita al Museo de la Ciudad.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Independencia 30. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Independencia 30."
+      "transport": "Buscá el ingreso del museo bajo la recova de Independencia 30, sobre Plaza San Martín.",
+      "photoTip": "Desde la plaza encuadrá la secuencia completa de arcos; bajo la recova, aprovechá la repetición de los pilares.",
+      "history": "El Cabildo fue sede del gobierno colonial local; hoy el edificio alberga actividades culturales y el Museo de la Ciudad.",
+      "features": "La recova comunica el edificio con la plaza y los patios permiten entender su organización interior.",
+      "routeEnd": "Caminá la recova de punta a punta, entrá al patio durante la visita y salí junto al pasaje Santa Catalina.",
+      "visitTip": "Con el museo cerrado, la recova y el lateral hacia Santa Catalina permiten leer el edificio desde afuera."
     },
     "en": {
       "description": "Cabildo de Córdoba in Córdoba, Argentina. The arcade facing the square and the courtyards show the layout of the old civic building.",
@@ -231,8 +287,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "The city museum lists visitor tours at noon and 4 pm, with places assigned on arrival.",
       "admission": "Free admission to the city museum.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Independencia 30. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Independencia 30."
+      "transport": "Find the museum entrance under the arcade at Independencia 30, on Plaza San Martín.",
+      "photoTip": "Frame the full row of arches from the square and use the repeating pillars under the arcade.",
+      "history": "The Cabildo housed the colonial municipal government; today it hosts cultural activities and the City Museum.",
+      "features": "The arcades tie the building to the square, while the courtyards show its interior layout.",
+      "routeEnd": "Walk the length of the arcade, visit the courtyard during museum hours and leave by Pasaje Santa Catalina.",
+      "visitTip": "When the museum is closed, the arcade and Santa Catalina side show how the exterior is organized."
     }
   },
   {
@@ -255,8 +315,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Consultá la agenda y el horario de acceso antes de ir.",
       "admission": "Consultá las condiciones de la visita en la ficha del lugar.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Rosario de Santa Fe 218. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Rosario de Santa Fe 218."
+      "transport": "Desde Plaza San Martín seguí Rosario de Santa Fe hasta el 218, en la esquina de Ituzaingó.",
+      "photoTip": "Desde la vereda opuesta de Ituzaingó incluí ambas fachadas; en el patio revisá la regla de fotografía de sala.",
+      "history": "La residencia colonial se asocia con Rafael de Sobremonte y conserva la escala de una vivienda urbana histórica.",
+      "features": "Los patios y las galerías ayudan a distinguir los ambientes de circulación de las salas domésticas.",
+      "routeEnd": "Empezá por la esquina exterior, ubicá el zaguán y seguí la secuencia de patios durante la visita.",
+      "visitTip": "Reservá 35–45 minutos para comparar los patios y las salas, además del traslado desde la plaza."
     },
     "en": {
       "description": "Museo Histórico Provincial Marqués de Sobremonte in Córdoba, Argentina. The colonial house preserves the relationship between corner balconies, courtyards and domestic rooms.",
@@ -265,8 +329,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Check the program and entry hours before setting out.",
       "admission": "Check admission details on the venue listing.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Rosario de Santa Fe 218. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Rosario de Santa Fe 218."
+      "transport": "From Plaza San Martín, follow Rosario de Santa Fe to number 218 at Ituzaingó.",
+      "photoTip": "From the opposite Ituzaingó sidewalk, frame both street fronts; check the museum's photography rules inside.",
+      "history": "The colonial residence is associated with Rafael de Sobremonte and preserves the scale of a historic urban home.",
+      "features": "The courtyards and galleries distinguish circulation spaces from domestic rooms.",
+      "routeEnd": "Start at the street corner, locate the entrance passage and follow the courtyards during the visit.",
+      "visitTip": "Allow 35–45 minutes to compare courtyards and rooms, plus the walk from the square."
     }
   },
   {
@@ -289,8 +357,12 @@
       "operator": "Compañía de Jesús",
       "hours": "Organizá la visita al interior alrededor de los oficios religiosos.",
       "admission": "El exterior se recorre gratis desde Caseros.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Obispo Trejo y Caseros. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Obispo Trejo."
+      "transport": "Llegá a Obispo Trejo y Caseros desde Independencia por Caseros; el acceso del templo da a la esquina.",
+      "photoTip": "Usá la esquina opuesta de Caseros para mostrar el volumen de piedra y su relación con la calle.",
+      "history": "La iglesia formó parte del conjunto jesuita que reunió culto, enseñanza y residencia en la misma manzana.",
+      "features": "La mampostería exterior contrasta con la bóveda interior de madera y el retablo.",
+      "routeEnd": "Mirá la fachada desde Caseros, entrá cuando el templo reciba visitas y continuá por Trejo hacia el Monserrat.",
+      "visitTip": "Si solo tenés 15 minutos, combiná la fachada con un paseo corto por la cuadra de Obispo Trejo."
     },
     "en": {
       "description": "Iglesia de la Compañía de Jesús in Córdoba, Argentina. The Jesuit church is distinguished by the vaulted wooden roof over its nave.",
@@ -299,8 +371,12 @@
       "operator": "Society of Jesus",
       "hours": "Plan an interior visit around religious services.",
       "admission": "The exterior is free to view from Caseros.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Obispo Trejo y Caseros. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Obispo Trejo."
+      "transport": "Reach Obispo Trejo and Caseros via Caseros from Independencia; the church entrance is at the corner.",
+      "photoTip": "Use the opposite Caseros corner to show the stone mass and its relation to the street.",
+      "history": "The church belonged to the Jesuit complex that brought worship, education and residence together in one block.",
+      "features": "The exterior masonry contrasts with the wooden vault and altarpiece inside.",
+      "routeEnd": "See the façade from Caseros, enter during visits and continue along Trejo toward Monserrat.",
+      "visitTip": "With 15 minutes, combine the façade with a short walk along Obispo Trejo."
     }
   },
   {
@@ -323,8 +399,12 @@
       "operator": "Universidad Nacional de Córdoba",
       "hours": "Visitas al museo jueves y viernes a las 11:00, 12:00, 15:00 y 16:00; sábados a las 10:00, 11:00 y 12:00.",
       "admission": "Entrada libre y gratuita al museo.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Obispo Trejo 294. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Obispo Trejo 294."
+      "transport": "Desde Caseros doblá hacia el sur por Obispo Trejo y buscá el número 294.",
+      "photoTip": "Desde la vereda opuesta del 294, encuadrá la portada en vertical para incluir la torre.",
+      "history": "El colegio surgió en la tradición educativa jesuita y continúa como institución de la Universidad Nacional de Córdoba.",
+      "features": "La portada y la torre se destacan sobre Obispo Trejo; su composición difiere de la fachada de piedra del templo vecino.",
+      "routeEnd": "Compará la fachada con la iglesia jesuita y seguí hasta Duarte Quirós para cerrar la vuelta manzana.",
+      "visitTip": "Es un colegio activo. Organizá la visita interior por sus horarios y reservá el resto para la calle."
     },
     "en": {
       "description": "Colegio Nacional de Monserrat in Córdoba, Argentina. The tower and portal mark a school that remains active in the Jesuit Block.",
@@ -333,8 +413,12 @@
       "operator": "National University of Córdoba",
       "hours": "Museum visits Thursday and Friday at 11 am, noon, 3 pm and 4 pm, and Saturday at 10 am, 11 am and noon.",
       "admission": "Free museum admission.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Obispo Trejo 294. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Obispo Trejo 294."
+      "transport": "From Caseros, turn south onto Obispo Trejo and look for number 294.",
+      "photoTip": "From the sidewalk opposite number 294, frame the portal vertically to include the tower.",
+      "history": "The school grew out of the Jesuit educational tradition and continues as part of the National University of Córdoba.",
+      "features": "The portal and tower stand out on Obispo Trejo and differ from the neighboring church's stone frontage.",
+      "routeEnd": "Compare the frontage with the Jesuit church, then continue to Duarte Quirós to complete the loop.",
+      "visitTip": "This is an active school. Plan any interior visit around its schedule and see the rest from the street."
     }
   },
   {
@@ -357,8 +441,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Lunes a viernes, 9:00 a 17:30.",
       "admission": "Entrada libre y gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Av. Colón y Rivera Indarte. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Colón."
+      "transport": "Desde Plaza Colón seguí por la avenida hasta Rivera Indarte y localizá el acceso peatonal de la cripta en la esquina.",
+      "photoTip": "Si se permite fotografiar, encuadrá dos arcos en profundidad y evitá bloquear el paso.",
+      "history": "La cripta subterránea conserva una etapa de la historia jesuita bajo una de las avenidas más transitadas del centro.",
+      "features": "Mirá las bóvedas y los muros de piedra para entender cómo se sostienen las salas bajo el nivel de la calle.",
+      "routeEnd": "Bajá por el acceso, recorré las salas abiertas y volvé por la peatonal para continuar hacia el casco histórico.",
+      "visitTip": "Si querés evitar escaleras, preguntá por el acceso antes de bajar; como alternativa, seguí a Plaza San Martín."
     },
     "en": {
       "description": "Cripta Jesuítica in Córdoba, Argentina. Beneath Avenida Colón, the crypt preserves stone walls and vaults in the city center.",
@@ -367,8 +455,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Monday to Friday, 9 am–5:30 pm.",
       "admission": "Free admission.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Av. Colón y Rivera Indarte. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Av. Colón."
+      "transport": "From Plaza Colón, follow the avenue to Rivera Indarte and locate the pedestrian entrance at the corner.",
+      "photoTip": "If photography is allowed, frame two arches in depth and keep the passage clear.",
+      "history": "This underground crypt preserves part of the Jesuit story beneath one of downtown's busiest avenues.",
+      "features": "Look at the vaults and stone walls to see how the rooms are supported below street level.",
+      "routeEnd": "Enter below street level, walk the open galleries and return via the pedestrian street toward the historic center.",
+      "visitTip": "If you want to avoid steps, ask about access before descending; Plaza San Martín is an alternative."
     }
   },
   {
@@ -391,8 +483,12 @@
       "operator": "Mercado Norte",
       "hours": "La mañana es el momento para recorrer los puestos; para almorzar, llegá al mediodía.",
       "admission": "El gasto depende de lo que compres en cada puesto.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Oncativo 50. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Oncativo 50."
+      "transport": "Desde avenida Colón seguí hacia Oncativo y usá el acceso del número 50.",
+      "photoTip": "Hacé la toma del frente desde Oncativo; pedí permiso antes de fotografiar a quienes atienden los puestos.",
+      "history": "El Mercado Norte reunió el abastecimiento y la cocina popular del barrio; los puestos siguen dando vida al edificio.",
+      "features": "Observá cómo la cubierta común, los corredores y el frente de Oncativo ordenan puestos y comedores.",
+      "routeEnd": "Dá una vuelta completa por los puestos de productos y elegí después dónde sentarte a comer.",
+      "visitTip": "Si vas por comida, dejá la hora del almuerzo para los comedores y el recorrido de compras para antes."
     },
     "en": {
       "description": "Mercado Norte in Córdoba, Argentina. Food stalls and lunch counters share the market's roof.",
@@ -401,8 +497,12 @@
       "operator": "Mercado Norte",
       "hours": "Morning suits the market stalls; arrive around noon for lunch.",
       "admission": "Pay for what you buy at each stall.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Oncativo 50. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Oncativo 50."
+      "transport": "From Avenida Colón, head toward Oncativo and use the entrance at number 50.",
+      "photoTip": "Photograph the frontage from Oncativo and ask before photographing market vendors.",
+      "history": "Mercado Norte brought local provisioning and everyday cooking together; its stalls still bring the building to life.",
+      "features": "Look at how the common roof, aisles and Oncativo frontage organize the stalls and dining counters.",
+      "routeEnd": "Walk a loop past the produce stalls before choosing a counter for lunch.",
+      "visitTip": "If lunch is the goal, browse the stalls first and save midday for the counters."
     }
   },
   {
@@ -425,8 +525,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Las puertas abren según el horario de cada función.",
       "admission": "Elegí el espectáculo y consultá la tarifa de su boletería.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Av. Vélez Sarsfield 365. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Vélez Sarsfield 365."
+      "transport": "Desde el centro bajá por Vélez Sarsfield hacia Duarte Quirós y ubicá el número 365.",
+      "photoTip": "Desde la acera opuesta levantá apenas el encuadre para incluir columnas y remate superior.",
+      "history": "El teatro se inauguró en 1891 y se convirtió en una de las salas emblemáticas de la ópera y la música de Córdoba.",
+      "features": "La fachada academicista mira a Vélez Sarsfield; en función, la sala permite apreciar la disposición de platea y palcos.",
+      "routeEnd": "Mirá la fachada desde enfrente, cruzá por la esquina y acercate a la boletería si tenés función.",
+      "visitTip": "Para ver la sala, elegí una función o una visita anunciada por el teatro y llegá antes de la apertura de puertas."
     },
     "en": {
       "description": "Teatro del Libertador General San Martín in Córdoba, Argentina. The academic-style frontage marks a historic hall for opera, concerts and ballet.",
@@ -435,8 +539,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Doors open according to the time of each performance.",
       "admission": "Choose a performance and check its box-office prices.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Av. Vélez Sarsfield 365. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Av. Vélez Sarsfield 365."
+      "transport": "From downtown, walk south on Vélez Sarsfield toward Duarte Quirós and locate number 365.",
+      "photoTip": "From the opposite sidewalk, tilt slightly upward to include the columns and upper cornice.",
+      "history": "The theater opened in 1891 and became one of Córdoba's landmark opera and concert venues.",
+      "features": "The academic-style frontage faces Vélez Sarsfield; at a performance, look for the arrangement of stalls and boxes.",
+      "routeEnd": "See the façade from opposite, cross at the corner and head to the box office if attending a performance.",
+      "visitTip": "To see the auditorium, choose a performance or an advertised tour and arrive before doors open."
     }
   },
   {
@@ -458,8 +566,12 @@
       "operator": "Orden de los Hermanos Menores Capuchinos",
       "hours": "Organizá el ingreso al templo alrededor de los oficios religiosos.",
       "admission": "La fachada se visita gratis; consultá por separado las visitas guiadas.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Hacé una toma general desde el punto anterior y acercate después a los detalles que describe la guía."
+      "transport": "Desde Hipólito Yrigoyen, rodeá el Buen Pastor hacia Buenos Aires y buscá el ingreso en el 693.",
+      "photoTip": "Desde el entorno del Buen Pastor encuadrá la fachada en vertical y dejá aire sobre los pináculos.",
+      "history": "El templo del Sagrado Corazón es un hito neogótico de Nueva Córdoba y convive con el paseo cultural del Buen Pastor.",
+      "features": "Buscá arcos apuntados, pináculos y figuras talladas en la portada; cambiá de lado para observar el perfil de las torres.",
+      "routeEnd": "Empezá en la vereda opuesta, cruzá por la esquina y acercate a los relieves del portal.",
+      "visitTip": "La vista exterior se combina con las fuentes del Buen Pastor; dejá la nave para fuera de los oficios."
     },
     "en": {
       "description": "Iglesia de los Capuchinos in Córdoba, Argentina. Pinnacles, figures and pointed arches concentrate the detail of the neo-Gothic façade.",
@@ -468,9 +580,14 @@
       "operator": "Order of Friars Minor Capuchin",
       "hours": "Plan church access around religious services.",
       "admission": "The façade is free to view. Check guided tour arrangements separately.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "Take a wide shot from that spot first, then move closer to the details described in this guide."
-    }
+      "transport": "From Hipólito Yrigoyen, go around Buen Pastor to Buenos Aires and find the entrance at number 693.",
+      "photoTip": "From the Buen Pastor side, frame the façade vertically with space above the pinnacles.",
+      "history": "The Sacred Heart church is a neo-Gothic landmark of Nueva Córdoba beside the Buen Pastor cultural complex.",
+      "features": "Look for pointed arches, pinnacles and carved figures at the entrance, then change sides to see the tower profile.",
+      "routeEnd": "Begin on the opposite sidewalk, cross at the corner and inspect the reliefs on the portal.",
+      "visitTip": "Combine the exterior with the Buen Pastor fountains and visit the nave outside services."
+    },
+    "mapName": "Iglesia del Sagrado Corazón de Jesús de los Capuchinos"
   },
   {
     "slug": "paseo-buen-pastor",
@@ -492,8 +609,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Capilla, muestras y fotogalería de lunes a domingo de 10:00 a 19:00. Fuentes danzantes cada hora de 17:00 a 21:00.",
       "admission": "La explanada y las fuentes se recorren gratis.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Hipólito Yrigoyen 325."
+      "transport": "Entrá a la explanada desde Hipólito Yrigoyen 325; usá la vereda de Buenos Aires para llegar a los Capuchinos.",
+      "photoTip": "Desde el borde exterior de la explanada, buscá una vista que reúna agua y fachada sin bloquear el paso.",
+      "history": "El paseo cultural recuperó un antiguo conjunto de reclusión y conservó su capilla como parte del nuevo uso público.",
+      "features": "La capilla y las salas cierran la explanada de las fuentes, con la iglesia de los Capuchinos como referencia del entorno.",
+      "routeEnd": "Bordeá las fuentes, mirá la capilla y cerrá la vuelta en la esquina de Buenos Aires.",
+      "visitTip": "Si querés sumar las fuentes danzantes, acomodá la visita a una de las pasadas de la tarde."
     },
     "en": {
       "description": "Paseo del Buen Pastor in Córdoba, Argentina. The cultural center incorporates the former chapel and opens onto a plaza beside the fountains.",
@@ -502,8 +623,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Chapel and galleries daily 10 am–7 pm. Fountain shows on the hour from 5 to 9 pm.",
       "admission": "The plaza and fountains are free to visit.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "For a wide photograph, start from Av. Hipólito Yrigoyen 325."
+      "transport": "Enter the plaza from Hipólito Yrigoyen 325; use the Buenos Aires sidewalk to reach the Capuchin church.",
+      "photoTip": "From the outer edge of the plaza, fit water and frontage in one frame without blocking the path.",
+      "history": "The cultural center adapted a former detention complex and retained its chapel as part of the new public use.",
+      "features": "The chapel and galleries frame the fountain plaza, with the Capuchin church as a landmark nearby.",
+      "routeEnd": "Walk around the fountains, see the chapel and finish by the Buenos Aires corner.",
+      "visitTip": "If you want to see the dancing fountains, time the visit for one of the afternoon shows."
     }
   },
   {
@@ -526,8 +651,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Martes a domingos y feriados, 10:00 a 17:30.",
       "admission": "Entrada arancelada; los miércoles el ingreso es gratuito.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Hacé una toma general desde el punto anterior y acercate después a los detalles que describe la guía."
+      "transport": "Desde el Buen Pastor seguí por Yrigoyen hacia Plaza España hasta el acceso del 511.",
+      "photoTip": "Desde el acceso del jardín, centrá la fachada y usá el sendero como línea de entrada en la foto.",
+      "history": "La antigua residencia Ferreyra pasó a ser un museo provincial de bellas artes y conserva la escala de un palacio urbano.",
+      "features": "El jardín y la entrada de honor preparan la vista del frente de inspiración francesa; adentro, las salas combinan arte y arquitectura doméstica.",
+      "routeEnd": "Mirá el frente desde el jardín, recorré las salas abiertas y seguí a Plaza España al salir.",
+      "visitTip": "Reservá 45–60 minutos si te interesan tanto la casa como las obras. Los miércoles tienen entrada gratuita según el directorio municipal."
     },
     "en": {
       "description": "Museo Evita Palacio Ferreyra in Córdoba, Argentina. The French-inspired palace houses provincial art galleries behind a garden on Yrigoyen.",
@@ -536,8 +665,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Tuesday to Sunday and public holidays, 10 am–5:30 pm.",
       "admission": "Paid admission, with free entry on Wednesdays.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "Take a wide shot from that spot first, then move closer to the details described in this guide."
+      "transport": "From Buen Pastor, follow Yrigoyen toward Plaza España to the entrance at number 511.",
+      "photoTip": "From the garden entrance, center the façade and use the path as a leading line.",
+      "history": "The former Ferreyra residence became a provincial fine-arts museum and retains the scale of an urban mansion.",
+      "features": "The garden and ceremonial entrance frame the French-inspired front; inside, galleries combine art with residential architecture.",
+      "routeEnd": "See the frontage from the garden, visit the open galleries and continue to Plaza España afterward.",
+      "visitTip": "Allow 45–60 minutes for the house and its art. The municipal directory lists free Wednesday admission."
     }
   },
   {
@@ -560,8 +693,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Martes a domingos y feriados, 10:00 a 17:30.",
       "admission": "Entrada arancelada; los miércoles el ingreso es gratuito.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Poeta Lugones 411."
+      "transport": "Buscá la entrada en Poeta Lugones 411. Desde Plaza España, tomá un cruce señalizado hacia la vereda del museo.",
+      "photoTip": "Tomá una vista en diagonal desde la vereda amplia para que la curva se lea completa.",
+      "history": "El museo provincial lleva el nombre del pintor Emilio Caraffa y tiene una programación renovable de artes visuales.",
+      "features": "La fachada curva junto a Plaza España y los volúmenes de las salas muestran dos escalas del edificio.",
+      "routeEnd": "Mirá primero el frente curvo, consultá el plano de muestras al entrar y elegí después las salas de mayor interés.",
+      "visitTip": "Consultá qué muestras están montadas antes de combinarlo con el Palacio Ferreyra."
     },
     "en": {
       "description": "Museo Emilio Caraffa in Córdoba, Argentina. The museum's galleries host visual art exhibitions next to Plaza España.",
@@ -570,8 +707,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Tuesday to Sunday and public holidays, 10 am–5:30 pm.",
       "admission": "Paid admission, with free entry on Wednesdays.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "For a wide photograph, start from Av. Poeta Lugones 411."
+      "transport": "Find the entrance at Poeta Lugones 411. From Plaza España, use a marked crossing to the museum sidewalk.",
+      "photoTip": "Take an angled view from the wide sidewalk so the full curve reads clearly.",
+      "history": "The provincial museum is named for painter Emilio Caraffa and hosts a changing visual-arts program.",
+      "features": "The curved façade by Plaza España and the gallery volumes show two scales of the building.",
+      "routeEnd": "See the curved frontage first, check the exhibition plan inside and choose the galleries that interest you most.",
+      "visitTip": "Check which exhibitions are on before combining the visit with Palacio Ferreyra."
     }
   },
   {
@@ -594,8 +735,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Martes a domingos, 10:00 a 17:30.",
       "admission": "Entrada arancelada; los miércoles el ingreso es gratuito.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Poeta Lugones 395."
+      "transport": "Buscá el acceso en Poeta Lugones 395, junto al sector de museos de Plaza España.",
+      "photoTip": "Desde afuera, encuadrá la escalinata y los rótulos de la entrada; en sala, revisá las reglas antes de usar flash.",
+      "history": "Las colecciones de historia natural de Córdoba pasaron a un edificio que reúne muestras de geología y paleontología junto al parque.",
+      "features": "La circulación en rampa une los niveles y permite comparar fósiles, minerales y ejemplares de fauna.",
+      "routeEnd": "Después de la recepción, seguí el recorrido de rampas y dejá una pausa para comparar tamaños en la sala de fósiles.",
+      "visitTip": "Con chicos, reservá 45–60 minutos y elegí primero la sección de fósiles si el tiempo es corto."
     },
     "en": {
       "description": "Museo Provincial de Ciencias Naturales in Córdoba, Argentina. Fossil and wildlife collections explain the natural history of Córdoba.",
@@ -604,8 +749,12 @@
       "operator": "Agencia Córdoba Cultura",
       "hours": "Tuesday to Sunday, 10 am–5:30 pm.",
       "admission": "Paid admission, with free entry on Wednesdays.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "For a wide photograph, start from Av. Poeta Lugones 395."
+      "transport": "Find the entrance at Poeta Lugones 395, near the museum district around Plaza España.",
+      "photoTip": "Outside, frame the stairs and entrance signs; indoors, check the rules before using flash.",
+      "history": "Córdoba's natural history collections moved into a building by the park that brings geology and paleontology together.",
+      "features": "The ramp links gallery levels for comparison of fossils, minerals and wildlife specimens.",
+      "routeEnd": "After reception, follow the ramp and pause to compare the sizes of the fossils.",
+      "visitTip": "With children, allow 45–60 minutes and prioritize the fossil section if time is short."
     }
   },
   {
@@ -628,8 +777,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Espacio público de acceso libre.",
       "admission": "Gratis en la plaza.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Hacé una toma general desde el punto anterior y acercate después a los detalles que describe la guía."
+      "transport": "Desde Yrigoyen llegá por los cruces marcados y separá el destino de la plaza del ingreso al museo subterráneo.",
+      "photoTip": "En el borde de la plaza, acercate a los relieves para registrar su textura con luz lateral.",
+      "history": "Plaza España se consolidó como punto de encuentro entre Yrigoyen, los museos y el acceso al Parque Sarmiento.",
+      "features": "El relieve del hormigón y la planta circular contrastan con las fachadas de los museos del perímetro.",
+      "routeEnd": "Rodeá el borde peatonal, acercate a los relieves y salí hacia Poeta Lugones para seguir al Caraffa.",
+      "visitTip": "Con 15–25 minutos alcanza para la plaza; el museo bajo rasante requiere tiempo y horarios propios."
     },
     "en": {
       "description": "Plaza España in Córdoba, Argentina. Concrete reliefs and forms distinguish this circular square among the museums.",
@@ -638,8 +791,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Public square with open access.",
       "admission": "The square is free to visit.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "Take a wide shot from that spot first, then move closer to the details described in this guide."
+      "transport": "From Yrigoyen, use marked crossings and distinguish the square from the underground museum entrance.",
+      "photoTip": "At the edge of the square, move close enough to record the concrete texture in side light.",
+      "history": "Plaza España became a meeting point between Yrigoyen, the museums and the entrance to Parque Sarmiento.",
+      "features": "The concrete reliefs and circular plan contrast with the museum façades around the perimeter.",
+      "routeEnd": "Follow the pedestrian edge, look at the reliefs and exit toward Poeta Lugones for the Caraffa Museum.",
+      "visitTip": "Allow 15–25 minutes for the square; the underground museum has separate hours and takes additional time."
     }
   },
   {
@@ -662,8 +819,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Paseo público; aprovechá las horas de luz para recorrer los senderos.",
       "admission": "Gratis en el parque; los recintos vecinos tienen sus propias condiciones.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Deodoro Roca."
+      "transport": "Entrá por avenida Deodoro Roca desde el entorno de Plaza España. Para una visita breve, fijá primero el lago como punto de vuelta.",
+      "photoTip": "Desde la orilla despejada, encuadrá el agua con el arbolado al fondo en vez de usar el zoom desde la avenida.",
+      "history": "El parque de fines del siglo XIX incorporó un gran paisaje recreativo a la expansión de Nueva Córdoba.",
+      "features": "El lago, las lomas y los paseos arbolados permiten leer el relieve a medida que se aleja la ciudad.",
+      "routeEnd": "Empezá por Deodoro Roca, seguí a la orilla del lago y regresá por un sendero alto para cambiar de perspectiva.",
+      "visitTip": "Reservá al menos 45 minutos para el lago y un regreso tranquilo; los museos de borde son una parada aparte."
     },
     "en": {
       "description": "Parque Sarmiento in Córdoba, Argentina. The landscaped park has tree-lined walks and a lake among the hills east of downtown.",
@@ -672,8 +833,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Public park. Walk the trails during daylight.",
       "admission": "The park is free. Neighboring venues have their own admission.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "For a wide photograph, start from Av. Deodoro Roca."
+      "transport": "Enter via Avenida Deodoro Roca from the Plaza España area. For a short visit, set the lake as your turnaround point.",
+      "photoTip": "From a clear spot on the shore, frame the water with trees behind it instead of zooming in from the avenue.",
+      "history": "The late-nineteenth-century park brought a large recreational landscape to the expansion of Nueva Córdoba.",
+      "features": "The lake, slopes and tree-lined walks reveal the terrain as the city recedes.",
+      "routeEnd": "Start on Deodoro Roca, continue to the lakeshore and return on a higher path for a different view.",
+      "visitTip": "Allow at least 45 minutes for the lake and a relaxed return; the surrounding museums are separate stops."
     }
   },
   {
@@ -696,8 +861,12 @@
       "operator": "Gobierno de la Provincia de Córdoba",
       "hours": "Vista exterior desde el entorno del Centro Cultural Córdoba.",
       "admission": "El paseo exterior es gratuito.",
-      "transport": "Desde Plaza Colón seguí la avenida hacia el centro, girá al sur por General Paz y continuá hacia Nueva Córdoba por Vélez Sarsfield e Hipólito Yrigoyen.",
-      "photoTip": "Hacé una toma general desde el punto anterior y acercate después a los detalles que describe la guía."
+      "transport": "Desde Plaza España seguí Poeta Lugones hacia el Centro Cultural Córdoba y buscá la torre desde su explanada.",
+      "photoTip": "Alejate hacia el borde de la explanada para incluir la base y el remate en un cuadro vertical.",
+      "history": "La torre se incorporó al paisaje de Nueva Córdoba en el ciclo de obras del Bicentenario y marca el entorno del Centro Cultural Córdoba.",
+      "features": "La silueta helicoidal cambia al rodear la explanada y sirve de referencia entre los museos y el parque.",
+      "routeEnd": "Mirá la torre desde la avenida, acercate a la explanada y cambiá de ángulo hacia el borde del parque.",
+      "visitTip": "Es una parada exterior de 10–15 minutos que encaja entre Plaza España y Parque Sarmiento."
     },
     "en": {
       "description": "Faro del Bicentenario in Córdoba, Argentina. The spiral tower rises above the edge of Parque Sarmiento.",
@@ -706,8 +875,12 @@
       "operator": "Government of Córdoba Province",
       "hours": "View the exterior from the grounds around Centro Cultural Córdoba.",
       "admission": "The exterior is free to view.",
-      "transport": "From Plaza Colón, follow the avenue downtown, turn south onto General Paz, and continue toward Nueva Córdoba via Vélez Sarsfield and Hipólito Yrigoyen.",
-      "photoTip": "Take a wide shot from that spot first, then move closer to the details described in this guide."
+      "transport": "From Plaza España, follow Poeta Lugones toward Centro Cultural Córdoba and look for the tower from its esplanade.",
+      "photoTip": "Step back to the edge of the esplanade to include base and tip in a vertical frame.",
+      "history": "The tower entered the Nueva Córdoba skyline during the Bicentennial building program and marks the Centro Cultural Córdoba area.",
+      "features": "The spiral silhouette changes as you circle the esplanade and serves as a landmark between the museums and park.",
+      "routeEnd": "See the tower from the avenue, walk to the esplanade and change angles toward the park edge.",
+      "visitTip": "This is a 10–15 minute exterior stop between Plaza España and Parque Sarmiento."
     }
   },
   {
@@ -730,8 +903,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Organizá el paseo según las jornadas de feria de Güemes.",
       "admission": "El paseo es gratuito; cada puesto fija el precio de sus productos.",
-      "transport": "Desde Plaza Colón bajá hacia la Cañada. Seguí el corredor hasta Bulevar San Juan y después buscá el cruce hacia la dirección de la ficha.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Pasaje Revol."
+      "transport": "Desde Bulevar San Juan seguí por Belgrano y girá en Pasaje Revol hacia el paseo.",
+      "photoTip": "Desde la entrada del pasaje, retratá la continuidad de puestos y frentes; consultá antes de hacer primeros planos de artesanías.",
+      "history": "La feria de Güemes desarrolló una identidad artesanal en los pasajes que conectan Belgrano con La Cañada.",
+      "features": "La escala de pasaje y los frentes bajos acercan talleres, puestos y mesas de barrio.",
+      "routeEnd": "Entrá por Belgrano, recorré los puestos de Revol y salí hacia La Cañada al terminar.",
+      "visitTip": "Si vas por la feria, confirmá la jornada; para la arquitectura del barrio podés recorrer el pasaje fuera de la feria."
     },
     "en": {
       "description": "Paseo de las Artes in Córdoba, Argentina. The neighborhood fair brings craft stalls to the lanes of Güemes.",
@@ -740,8 +917,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Plan your walk around the Güemes fair days.",
       "admission": "The walk is free. Each stall sets its own prices.",
-      "transport": "From Plaza Colón, head toward La Cañada. Follow the corridor to Bulevar San Juan, then use a marked crossing toward the address on this page.",
-      "photoTip": "For a wide photograph, start from Pasaje Revol."
+      "transport": "From Bulevar San Juan, follow Belgrano and turn into Pasaje Revol.",
+      "photoTip": "From the lane entrance, photograph the line of stalls and façades; ask before taking close-ups of crafts.",
+      "history": "The Güemes fair developed a craft identity in the lanes connecting Belgrano with La Cañada.",
+      "features": "The narrow lanes and low frontage bring workshops, stalls and neighborhood cafés close together.",
+      "routeEnd": "Enter from Belgrano, browse the Revol stalls and exit toward La Cañada.",
+      "visitTip": "Check the fair day if shopping is your goal; you can walk the lane for the architecture outside fair hours."
     }
   },
   {
@@ -764,8 +945,12 @@
       "operator": "Universidad Nacional de Córdoba",
       "hours": "Las visitas se organizan según la agenda del observatorio.",
       "admission": "Consultá las condiciones de la actividad antes de reservar.",
-      "transport": "Desde Plaza Colón bajá hacia la Cañada. Seguí el corredor hasta Bulevar San Juan y después buscá el cruce hacia la dirección de la ficha.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Laprida 854."
+      "transport": "Llegá a Laprida 854 por el barrio Observatorio y usá el ingreso indicado por la agenda de visitas de la UNC.",
+      "photoTip": "Desde la vereda de Laprida, retrocedé hasta dejar las cúpulas separadas del arbolado en el encuadre.",
+      "history": "Fundado en 1871, el observatorio instaló la astronomía de observación en Córdoba y forma parte de la UNC.",
+      "features": "Las cúpulas destacan sobre la manzana y señalan dónde el edificio se adaptó al trabajo de los instrumentos.",
+      "routeEnd": "Leé el edificio desde la calle y seguí el circuito interno exclusivamente con la visita programada.",
+      "visitTip": "Si tu objetivo es la observación, elegí primero una fecha del programa universitario y revisá las instrucciones de acceso."
     },
     "en": {
       "description": "Observatorio Astronómico de Córdoba in Córdoba, Argentina. The observatory domes recall Córdoba's role in Argentine astronomy.",
@@ -774,8 +959,12 @@
       "operator": "National University of Córdoba",
       "hours": "Visits follow the observatory's program.",
       "admission": "Check the terms of the chosen activity before booking.",
-      "transport": "From Plaza Colón, head toward La Cañada. Follow the corridor to Bulevar San Juan, then use a marked crossing toward the address on this page.",
-      "photoTip": "For a wide photograph, start from Laprida 854."
+      "transport": "Reach Laprida 854 via the Observatorio district and use the entrance listed in the university visitor program.",
+      "photoTip": "From the Laprida sidewalk, step back until the domes sit clear of the trees in the frame.",
+      "history": "Founded in 1871, the observatory established observational astronomy in Córdoba and is part of the national university.",
+      "features": "The domes stand above the block and show where the building was adapted to house instruments.",
+      "routeEnd": "Read the building from the street and follow the interior circuit on a scheduled tour.",
+      "visitTip": "If observing is your goal, choose a date from the university program first and read its entry instructions."
     }
   },
   {
@@ -798,8 +987,12 @@
       "operator": "Orden de Predicadores",
       "hours": "Organizá el ingreso al templo alrededor de los oficios religiosos.",
       "admission": "La visita exterior es gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Vélez Sarsfield y Deán Funes. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Vélez Sarsfield."
+      "transport": "Desde avenida Colón bajá por General Paz hacia Vélez Sarsfield y ubicá la esquina de Deán Funes.",
+      "photoTip": "Desde el cruce de Deán Funes, usá un encuadre diagonal que conserve la torre y el frente.",
+      "history": "La presencia dominica dejó esta basílica como hito religioso del eje de Vélez Sarsfield.",
+      "features": "Desde Deán Funes se distinguen las torres, la portada y la cúpula por encima de la calle.",
+      "routeEnd": "Observá primero la esquina, cruzá para ver la portada y continuá hacia la Manzana Jesuítica por el eje céntrico.",
+      "visitTip": "La parada exterior lleva unos 15 minutos y encaja antes de continuar al casco histórico."
     },
     "en": {
       "description": "Basílica de Santo Domingo in Córdoba, Argentina. The towers and dome define the Dominican basilica's skyline.",
@@ -808,8 +1001,12 @@
       "operator": "Dominican Order",
       "hours": "Plan church access around religious services.",
       "admission": "The exterior is free to view.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Vélez Sarsfield y Deán Funes. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Vélez Sarsfield."
+      "transport": "From Avenida Colón, walk south along General Paz toward Vélez Sarsfield and locate the Deán Funes corner.",
+      "photoTip": "From the Deán Funes crossing, use a diagonal composition that keeps the tower and frontage in view.",
+      "history": "The Dominican presence left this basilica as a religious landmark on Vélez Sarsfield.",
+      "features": "From Deán Funes, the towers, portal and dome rise clearly above the street.",
+      "routeEnd": "View the corner first, cross to see the portal and continue downtown toward the Jesuit Block.",
+      "visitTip": "The exterior stop takes about 15 minutes and fits before continuing into the historic center."
     }
   },
   {
@@ -832,8 +1029,12 @@
       "operator": "Orden de la Merced",
       "hours": "Organizá el ingreso al templo alrededor de los oficios religiosos.",
       "admission": "La visita exterior es gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia 25 de Mayo y Rivadavia. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por 25 de Mayo."
+      "transport": "Desde Plaza San Martín caminá por la peatonal 25 de Mayo hasta Rivadavia.",
+      "photoTip": "En la esquina opuesta de Rivadavia, elegí un encuadre vertical que incluya ambas torres.",
+      "history": "El templo mercedario forma parte del patrimonio religioso del centro y su fachada se abre directamente a la peatonal.",
+      "features": "La portada y las dos torres se aprecian al levantar la vista desde la esquina de Rivadavia.",
+      "routeEnd": "Mirá el frente al llegar, cruzá el eje de la peatonal y acercate al portal si hay acceso.",
+      "visitTip": "Pasá primero por la fachada. Si está abierto entre oficios, reservá unos minutos más para la nave."
     },
     "en": {
       "description": "Basílica de La Merced in Córdoba, Argentina. The portal and towers of the Mercedarian church mark a change of scale along the pedestrian street.",
@@ -842,8 +1043,12 @@
       "operator": "Mercedarian Order",
       "hours": "Plan church access around religious services.",
       "admission": "The exterior is free to view.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward 25 de Mayo y Rivadavia. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from 25 de Mayo."
+      "transport": "From Plaza San Martín, follow the 25 de Mayo pedestrian street to Rivadavia.",
+      "photoTip": "From the opposite Rivadavia corner, use a vertical frame that includes both towers.",
+      "history": "The Mercedarian church is part of downtown's religious heritage and opens directly onto the pedestrian street.",
+      "features": "Look up from the Rivadavia corner to appreciate the portal and the paired towers.",
+      "routeEnd": "See the frontage on arrival, cross the pedestrian street and approach the portal if access is open.",
+      "visitTip": "See the façade first. If the church is open between services, save a few extra minutes for the nave."
     }
   },
   {
@@ -866,8 +1071,12 @@
       "operator": "Orden de Frailes Menores",
       "hours": "Organizá el ingreso al templo alrededor de los oficios religiosos.",
       "admission": "La visita exterior es gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Buenos Aires y Entre Ríos. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Buenos Aires."
+      "transport": "Desde Plaza San Martín seguí por Buenos Aires hasta Entre Ríos y localizá el ingreso del templo.",
+      "photoTip": "Usá la esquina opuesta para un perfil amplio y un encuadre corto para los detalles de la portada.",
+      "history": "La iglesia conserva en el centro una referencia de la presencia franciscana en Córdoba.",
+      "features": "En Buenos Aires y Entre Ríos, el frente del templo se entiende mejor como parte de una esquina de calles estrechas.",
+      "routeEnd": "Mirá la portada desde Entre Ríos, girá por Buenos Aires y acercate a la nave solo durante las visitas.",
+      "visitTip": "Para una vuelta breve desde Plaza San Martín, dedicá 10–15 minutos al exterior y regresá por Entre Ríos."
     },
     "en": {
       "description": "Iglesia San Francisco in Córdoba, Argentina. The Franciscan church forms a historic frontage at Buenos Aires and Entre Ríos.",
@@ -876,8 +1085,12 @@
       "operator": "Order of Friars Minor",
       "hours": "Plan church access around religious services.",
       "admission": "The exterior is free to view.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Buenos Aires y Entre Ríos. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Buenos Aires."
+      "transport": "From Plaza San Martín, follow Buenos Aires to Entre Ríos and locate the church entrance.",
+      "photoTip": "Use the opposite corner for a wider profile and a tight frame for portal details.",
+      "history": "The church preserves a downtown landmark of the Franciscan presence in Córdoba.",
+      "features": "At Buenos Aires and Entre Ríos, the church frontage is best read as part of a narrow-street corner.",
+      "routeEnd": "View the portal from Entre Ríos, turn along Buenos Aires and enter the nave only during visiting hours.",
+      "visitTip": "For a quick outing from Plaza San Martín, spend 10–15 minutes outside and return along Entre Ríos."
     }
   },
   {
@@ -900,8 +1113,12 @@
       "operator": "Monasterio Santa Catalina de Siena",
       "hours": "Recorrido exterior por Obispo Trejo y Deán Funes.",
       "admission": "La visita exterior es gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia el este por avenida Colón y tomá el giro hacia Obispo Trejo y Deán Funes. Abrí el trayecto para ver el cruce peatonal más directo.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Obispo Trejo."
+      "transport": "Desde Plaza San Martín tomá Deán Funes hacia Obispo Trejo y mirá el frente desde el espacio público.",
+      "photoTip": "Buscá un ángulo oblicuo desde Deán Funes para mostrar cómo se inserta el edificio en la cuadra.",
+      "history": "El convento de Santa Catalina recuerda la tradición de vida religiosa femenina en el casco histórico cordobés.",
+      "features": "Su frente conventual, más compacto que los grandes templos vecinos, se integra al paso de la peatonal.",
+      "routeEnd": "Recorré el frente hacia la esquina y continuá a pie por Deán Funes; respetá los accesos de clausura.",
+      "visitTip": "Consideralo una parada exterior de 10–15 minutos dentro de la caminata del casco histórico."
     },
     "en": {
       "description": "Iglesia y Monasterio de Santa Catalina de Siena in Córdoba, Argentina. The convent complex has a lower profile than the neighboring monumental churches.",
@@ -910,8 +1127,12 @@
       "operator": "Santa Catalina de Siena Monastery",
       "hours": "Exterior visit along Obispo Trejo and Deán Funes.",
       "admission": "The exterior is free to view.",
-      "transport": "From Plaza Colón, walk east along Avenida Colón and turn toward Obispo Trejo y Deán Funes. Open directions for the most direct pedestrian crossing.",
-      "photoTip": "For a wide photograph, start from Obispo Trejo."
+      "transport": "From Plaza San Martín, follow Deán Funes toward Obispo Trejo and see the frontage from the public street.",
+      "photoTip": "Use an oblique angle from Deán Funes to show how the building fits into the block.",
+      "history": "Santa Catalina convent recalls the tradition of women's religious life in Córdoba's historic center.",
+      "features": "Its compact convent frontage, smaller in scale than nearby monumental churches, follows the pedestrian street.",
+      "routeEnd": "Walk along the frontage to the corner and continue on Deán Funes while respecting enclosed convent access.",
+      "visitTip": "Allow 10–15 minutes for this exterior stop on a historic-center walk."
     }
   },
   {
@@ -934,8 +1155,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Consultá el horario de ingreso en la ficha municipal.",
       "admission": "Entrada libre y gratuita.",
-      "transport": "Desde Plaza Colón tomá transporte hacia el oeste. Marcá el ingreso de la ficha como destino para evitar bajarte en otro sector.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Francisco Yunyent 5491."
+      "transport": "Desde Alberdi, planificá el colectivo o taxi hasta Francisco Yunyent 5491 y usá el acceso principal señalizado.",
+      "photoTip": "En las curvas del sendero de flora nativa, encuadrá el cartel y las plantas desde el camino.",
+      "history": "El jardín conserva y exhibe plantas en recorridos temáticos, con ambientes que permiten comparar flora nativa y de otras regiones.",
+      "features": "Las pasarelas, el agua y los carteles interpretativos hacen legible la transición entre ambientes.",
+      "routeEnd": "Leé el plano de entrada, seguí el circuito de flora nativa y elegí un segundo ambiente si disponés de tiempo.",
+      "visitTip": "Reservá 45–75 minutos para dos ambientes y revisá el horario estacional antes del viaje al oeste."
     },
     "en": {
       "description": "Jardín Botánico de Córdoba in Córdoba, Argentina. The garden trails allow visitors to compare native and ornamental species in different settings.",
@@ -944,8 +1169,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Check entry hours on the municipal page.",
       "admission": "Free admission.",
-      "transport": "From Plaza Colón, take transport west. Set the entrance on this page as your destination to avoid getting off in a different part of the area.",
-      "photoTip": "For a wide photograph, start from Francisco Yunyent 5491."
+      "transport": "From Alberdi, plan a bus or taxi ride to Francisco Yunyent 5491 and use the marked main entrance.",
+      "photoTip": "At a bend on the native flora trail, frame a sign and plants from the path.",
+      "history": "The garden conserves and displays plants on themed trails, with spaces for comparing native flora with plants from other regions.",
+      "features": "Walkways, water and interpretive signs make the transitions between habitats easy to follow.",
+      "routeEnd": "Read the entrance map, follow the native flora trail and choose a second habitat if time allows.",
+      "visitTip": "Allow 45–75 minutes for two habitats and check seasonal opening hours before heading west."
     }
   },
   {
@@ -968,8 +1197,12 @@
       "operator": "Agencia Córdoba Deportes",
       "hours": "Buscá el aviso de apertura en jornadas con partido en el estadio.",
       "admission": "Paseo público de entrada gratuita.",
-      "transport": "Desde Plaza Colón tomá transporte hacia el oeste. Marcá el ingreso de la ficha como destino para evitar bajarte en otro sector.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Cárcano, junto al Estadio Mario Alberto Kempes."
+      "transport": "Desde Alberdi tomá transporte hacia Cárcano y elegí el ingreso del Parque del Kempes como destino.",
+      "photoTip": "Una curva arbolada del sendero ofrece perspectiva sin acercarte fuera del camino al cauce.",
+      "history": "El parque deportivo y recreativo ocupa el corredor del Suquía junto al estadio, con un uso distinto al de los días de partido.",
+      "features": "Los senderos abiertos alternan tramos arbolados y cruces cercanos al río.",
+      "routeEnd": "Desde el acceso hacé una vuelta corta por los senderos habilitados y regresá por el mismo ingreso si vas a tomar transporte.",
+      "visitTip": "Si hay partido, revisá el horario del parque antes de salir; el ingreso al estadio tiene sus propios controles."
     },
     "en": {
       "description": "Parque del Kempes in Córdoba, Argentina. Park paths combine recreation and greenery by the Suquía River.",
@@ -978,8 +1211,12 @@
       "operator": "Agencia Córdoba Deportes",
       "hours": "Check opening notices on stadium match days.",
       "admission": "Free public park.",
-      "transport": "From Plaza Colón, take transport west. Set the entrance on this page as your destination to avoid getting off in a different part of the area.",
-      "photoTip": "For a wide photograph, start from Av. Cárcano, junto al Estadio Mario Alberto Kempes."
+      "transport": "From Alberdi, take transport toward Cárcano and set the Parque del Kempes entrance as your destination.",
+      "photoTip": "A tree-lined bend gives a clear perspective while keeping you on the path away from the river channel.",
+      "history": "The sports and recreation park occupies the Suquía corridor by the stadium and has a visitor rhythm of its own on non-match days.",
+      "features": "Open paths alternate between wooded stretches and crossings near the river.",
+      "routeEnd": "From the entrance, make a short loop on open paths and return to the same gate for onward transport.",
+      "visitTip": "On match days, check park hours before leaving; the stadium has separate entry controls."
     }
   },
   {
@@ -1001,8 +1238,12 @@
       "operator": "Agencia Córdoba Deportes",
       "hours": "El acceso al recinto depende del calendario de eventos y del horario de apertura de puertas.",
       "admission": "Comprá la entrada en el canal que indique el organizador.",
-      "transport": "Desde Plaza Colón tomá transporte hacia el oeste. Marcá el ingreso de la ficha como destino para evitar bajarte en otro sector.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Av. Cárcano."
+      "transport": "Llegá por avenida Cárcano. Si vas a un evento, fijá como destino la puerta impresa en tu entrada y revisá el regreso.",
+      "photoTip": "Antes de llegar a los controles, buscá desde la explanada un ángulo abierto que muestre el volumen del estadio.",
+      "history": "El antiguo Estadio Córdoba fue sede del Mundial de 1978 y hoy lleva el nombre del futbolista Mario Alberto Kempes.",
+      "features": "La forma del recinto y la escala de las tribunas se distinguen desde el perímetro de Cárcano.",
+      "routeEnd": "Si vas a la cancha, ubicá primero tu puerta y un punto de encuentro; en una visita exterior seguí el perímetro peatonal habilitado.",
+      "visitTip": "En día de partido, dejá tiempo para los controles. Para una vuelta exterior, elegí una jornada sin evento."
     },
     "en": {
       "description": "Estadio Mario Alberto Kempes in Córdoba, Argentina. The World Cup stadium is the major sporting landmark of northwest Córdoba.",
@@ -1011,8 +1252,12 @@
       "operator": "Agencia Córdoba Deportes",
       "hours": "Access depends on the event calendar and gate opening time.",
       "admission": "Buy tickets through the event organizer's stated outlet.",
-      "transport": "From Plaza Colón, take transport west. Set the entrance on this page as your destination to avoid getting off in a different part of the area.",
-      "photoTip": "For a wide photograph, start from Av. Cárcano."
+      "transport": "Arrive via Avenida Cárcano. For an event, set the gate printed on your ticket as the destination and plan the return.",
+      "photoTip": "Before reaching the checkpoints, use the open forecourt for a wide angle showing the stadium's mass.",
+      "history": "The former Estadio Córdoba hosted the 1978 World Cup and is now named after footballer Mario Alberto Kempes.",
+      "features": "The stadium bowl and scale of the stands can be seen from the Cárcano perimeter.",
+      "routeEnd": "For a match, locate your gate and a meeting point first; for an exterior visit use the open pedestrian perimeter.",
+      "visitTip": "On match days, allow time for ticket checks. Choose a non-event day for an exterior walk."
     }
   },
   {
@@ -1035,8 +1280,12 @@
       "operator": "Municipalidad de Córdoba",
       "hours": "Consultá el horario municipal antes de salir hacia la Costanera Norte.",
       "admission": "Entrada libre y gratuita.",
-      "transport": "Desde Plaza Colón caminá hacia La Cañada y seguí hasta la Costanera. Cruzá el Suquía por el puente de General Paz.",
-      "photoTip": "Para fotografiar el conjunto, empezá por Bv. Las Heras."
+      "transport": "Desde La Cañada seguí la Costanera hasta General Paz y cruzá el puente a la ribera norte.",
+      "photoTip": "Desde el sendero junto a General Paz, encuadrá el puente y el Suquía desde el lado del parque.",
+      "history": "El histórico paseo de la ribera norte volvió a vincular el centro con el Suquía tras la renovación del parque.",
+      "features": "Los senderos y áreas abiertas recuperan vistas hacia el cauce y el puente de General Paz.",
+      "routeEnd": "Entrá desde General Paz, recorré los senderos interiores y volvé por el borde del río antes de cruzar al centro.",
+      "visitTip": "Con 25–35 minutos podés combinar el interior del parque con una vista desde el acceso del puente."
     },
     "en": {
       "description": "Parque Las Heras Elisa in Córdoba, Argentina. The restored park provides green space along the Suquía next to the General Paz bridge.",
@@ -1045,8 +1294,12 @@
       "operator": "Municipality of Córdoba",
       "hours": "Check municipal opening hours before heading to Costanera Norte.",
       "admission": "Free admission.",
-      "transport": "From Plaza Colón, walk toward La Cañada and follow it to the riverside. Cross the Suquía on the General Paz bridge.",
-      "photoTip": "For a wide photograph, start from Bv. Las Heras."
+      "transport": "From La Cañada, follow the riverfront to General Paz and cross the bridge to the north bank.",
+      "photoTip": "From the path by General Paz, frame the bridge and the Suquía from the park side.",
+      "history": "The historic north-bank promenade reconnected downtown with the Suquía after the park refurbishment.",
+      "features": "Paths and open spaces restore views toward the river and General Paz bridge.",
+      "routeEnd": "Enter from General Paz, follow the inner paths and return along the river before crossing downtown.",
+      "visitTip": "Allow 25–35 minutes for the inner park and a view from the bridge approach."
     }
   }
 ]

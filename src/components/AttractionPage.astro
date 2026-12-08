@@ -13,7 +13,7 @@ const select = (es: string, english: string) => en ? english : es;
 const content = place[locale];
 const district = en ? ({ Centro: 'Downtown', 'Centro Histórico': 'Historic center', 'Zona noroeste': 'Northwest Córdoba' }[place.district] ?? place.district) : place.district;
 const title = select(`${place.name} en Córdoba: visita y cómo llegar`, `${place.name}, Córdoba: visitor guide and directions`);
-const destination = `${place.name}, ${place.address}, Córdoba, Argentina`;
+const destination = `${place.mapName ?? place.name}, ${place.address}, Córdoba, Argentina`;
 const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
 const directions = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Plaza Colón, Alberdi, Córdoba, Argentina')}&destination=${encodeURIComponent(destination)}&travelmode=${place.far ? 'transit' : 'walking'}`;
 const photo = place.photo;
@@ -25,13 +25,14 @@ const nearby = [
   ...districtStops.slice(0, position).reverse(),
 ].slice(0, 4);
 const description = content.description;
-const routeHeading = select('Recorrido y fotografía', 'Walk and photography');
+
 const faqs = [
   { question: select('¿Dónde empiezo la visita?', 'Where should I start the visit?'), answer: content.walk },
   { question: select('¿Cómo llego desde Plaza Colón?', 'How do I get here from Plaza Colón?'), answer: content.transport },
   { question: select('¿Cuándo puedo entrar?', 'When can I visit?'), answer: content.hours },
   { question: select('¿Hay que pagar entrada?', 'Do I need a ticket?'), answer: content.admission },
   { question: select('¿Dónde conviene detenerse para una foto?', 'Where should I stop for a photo?'), answer: content.photoTip },
+  { question: select('¿Cómo aprovecho una visita corta?', 'How should I plan a short visit?'), answer: content.visitTip },
 ];
 const site = Astro.site ?? new URL('https://plazacolonarg.com');
 const pageUrl = new URL(attractionPath(place.slug, locale), site).href;
@@ -67,18 +68,19 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
         <span aria-current="page">{place.name}</span>
       </nav>
       <h1>{place.name}</h1>
-      <p class="lead">{content.walk}</p>
+      <p class="lead">{content.context}</p>
       <p>{district} · {content.hours}</p>
       <a class="button button-bronze" href={map}>{select('Ubicación en Google Maps', 'Location on Google Maps')}</a>
+      <section id="gestion" class="attraction-management">
+        <h2>{select(`Sobre ${place.name}`, `About ${place.name}`)}</h2>
+        <p><strong>{select('Gestión del lugar', 'Managed by')}</strong> · {content.operator}</p>
+        <p>{content.history}</p>
+        <p><a href={source}>{select('Fuente e información de visita', 'Source and visitor information')}</a></p>
+      </section>
       {photo && <figure class="attraction-photo">
         <img src={photo.src} alt={place.name} width={photo.width} height={photo.height} fetchpriority="high" />
         <figcaption><a href={photo.source}>{select('Fuente de la fotografía', 'Photograph source')}</a></figcaption>
       </figure>}
-      <section>
-        <h2>{select('Sobre el lugar', 'About the place')}</h2>
-        <p>{content.context}</p>
-        {content.operator && <p><strong>{select('Gestión', 'Managed by')}</strong> · {content.operator}</p>}
-      </section>
       <section>
         <h2>{select('Datos de visita', 'Visit information')}</h2>
         <dl class="topic-facts">
@@ -94,8 +96,20 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
         <p><a href={directions}>{select('Abrir el trayecto desde Alberdi', 'Open directions from Alberdi')}</a></p>
       </section>
       <section>
-        <h2>{routeHeading}</h2>
-        <ol><li>{content.walk}</li><li>{content.photoTip}</li></ol>
+        <h2>{select('Qué observar', 'What to look for')}</h2>
+        <p>{content.features}</p>
+      </section>
+      <section>
+        <h2>{select('Consejos de visita', 'Planning your visit')}</h2>
+        <p>{content.visitTip}</p>
+      </section>
+      <section>
+        <h2>{select('Recorrido a pie', 'Walking route')}</h2>
+        <ol><li>{content.walk}</li><li>{content.routeEnd}</li></ol>
+      </section>
+      <section>
+        <h2>{select('Dónde hacer fotos', 'Photo locations')}</h2>
+        <p>{content.photoTip}</p>
       </section>
       <section>
         <h2>{select('Opiniones de visitantes', 'Visitor reviews')}</h2>
@@ -124,6 +138,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
   <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 </BaseLayout>
 <style>
+  .attraction-management { border-inline-start: 3px solid #ad8251; padding: .25rem 0 .25rem 1.25rem; }
   .attraction-photo { margin: 1.75rem 0; }
   .attraction-photo img { width: 100%; height: auto; max-height: 36rem; object-fit: contain; }
 </style>

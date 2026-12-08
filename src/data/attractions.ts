@@ -3,6 +3,10 @@ import listings from './attractions.json';
 export interface AttractionCopy {
   description: string;
   context: string;
+  history: string;
+  features: string;
+  routeEnd: string;
+  visitTip: string;
   walk: string;
   operator: string;
   hours: string;
@@ -14,6 +18,7 @@ export interface AttractionCopy {
 export interface Attraction {
   slug: string;
   name: string;
+  mapName?: string;
   district: string;
   address: string;
   far: boolean;
