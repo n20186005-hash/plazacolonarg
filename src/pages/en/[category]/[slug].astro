@@ -1,0 +1,19 @@
+---
+import TopicPage from '../../../components/TopicPage.astro';
+import AttractionPage from '../../../components/AttractionPage.astro';
+import { ATTRACTIONS, type Attraction } from '../../../data/attractions';
+import { type Topic } from '../../../lib/topics';
+import { ENGLISH_TOPICS } from '../../../lib/topic-locales';
+
+export const prerender = true;
+export function getStaticPaths() {
+  return [
+    ...ENGLISH_TOPICS.map((topic) => ({ params: { category: topic.category, slug: topic.slug }, props: { topic } })),
+    ...ATTRACTIONS.map((place) => ({ params: { category: 'alrededores', slug: place.slug }, props: { place } })),
+  ];
+}
+const { topic, place } = Astro.props as { topic?: Topic; place?: Attraction };
+---
+
+{place && <AttractionPage place={place} locale="en" />}
+{topic && <TopicPage topic={topic} locale="en" />}

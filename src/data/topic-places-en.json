@@ -1,0 +1,61 @@
+{
+  "iglesia-maria-auxiliadora": {
+    "name": "Iglesia María Auxiliadora",
+    "address": "Rodríguez Peña and Avenida Colón, Alberdi",
+    "transport": "From the square, cross at Rodríguez Peña and look for the church entrance. Plan your visit around worship services.",
+    "source": "https://turismo.cordoba.gob.ar/tag/barrio-alberdi/"
+  },
+  "la-piojera": {
+    "name": "Centro Cultural La Piojera",
+    "address": "Av. Colón 1559, Alberdi",
+    "operator": "Municipality of Córdoba and neighborhood organizations",
+    "hours": "See the cultural center’s event listings.",
+    "photo": "/images/alrededores/la-piojera.webp",
+    "transport": "Follow Colón Avenue west to 1559. Before leaving, confirm the time of the chosen performance.",
+    "source": "https://turismo.cordoba.gob.ar/centro-cultural-la-piojera/"
+  },
+  "museo-casa-reforma": {
+    "name": "Museo Casa de la Reforma Universitaria",
+    "address": "Paseo de la Reforma Universitaria at La Rioja, Alberdi",
+    "hours": "Monday to Friday, from 8:00 a.m. to 2:00 p.m.",
+    "admission": "Free entry.",
+    "photo": "/images/alrededores/museo-casa-reforma.webp",
+    "operator": "National University of Córdoba",
+    "transport": "Walk west from Plaza Colón and look for the entrance on La Rioja near Hospital Nacional de Clínicas.",
+    "source": "https://turismo.cordoba.gob.ar/museo-casa-de-la-reforma-universitaria/"
+  },
+  "museo-ciencias-salud": {
+    "name": "Museo de Ciencias de la Salud",
+    "address": "Hospital Nacional de Clínicas, Santa Rosa 1564, Alberdi",
+    "operator": "National University of Córdoba",
+    "transport": "Enter the property through Santa Rosa and ask at reception for access to the museum before going to the healthcare sector.",
+    "source": "https://www.fcm.unc.edu.ar/"
+  },
+  "plaza-de-la-musica": {
+    "name": "Plaza de la Música",
+    "address": "Avenida Costanera and Mendoza, Alberdi",
+    "transport": "From the square, follow Mendoza toward the Suquía. For a show, use the entrance specified on your ticket.",
+    "source": "https://turismo.cordoba.gob.ar/tag/barrio-alberdi/"
+  },
+  "isla-de-los-patos": {
+    "name": "Isla de los Patos",
+    "address": "Suquía River near Puente Avellaneda, Alberdi",
+    "operator": "Municipality of Córdoba",
+    "transport": "Head from Avenida Colón to the riverfront near Puente Avellaneda, then follow the pedestrian signs to the island.",
+    "source": "https://turismo.cordoba.gob.ar/circuito-no6-parque-las-heras-elisa-hasta-isla-de-los-patos/"
+  },
+  "mercado-alberdi": {
+    "name": "Mercado Alberdi",
+    "address": "Mendoza and Avenida Costanera, Alberdi",
+    "transport": "Continue Mendoza towards the river and look for access to the market in the Plaza de la Música sector.",
+    "source": "https://turismo.cordoba.gob.ar/tag/barrio-alberdi/"
+  },
+  "plaza-colon": {
+    "name": "Plaza Colón",
+    "address": "Av. Colón, Alberdi",
+    "operator": "Municipality of Córdoba",
+    "transport": "Arrive on Colón Avenue and choose a marked intersection to enter the square.",
+    "source": "https://maps.app.goo.gl/VFVHXX42gPEcgbg76",
+    "rating": "4.1 / 5 · 18,879 reviews · Google Maps · October 22, 2026"
+  }
+}

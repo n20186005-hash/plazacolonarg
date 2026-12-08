@@ -1,23 +1,22 @@
 ---
-import { topicsByCategory } from '../lib/topics';
+import { localizedTopics, topicHref } from '../lib/topic-locales';
 
 interface Props {
   locale?: 'es' | 'en';
 }
 const { locale = 'es' } = Astro.props;
-// New topic pages are Spanish-only for now; only show the cluster on the Spanish homepage.
-const groups = locale === 'es' ? topicsByCategory() : [];
+const en = locale === 'en';
+const groups = localizedTopics(locale);
 ---
 
 {
   groups.length > 0 && (
     <section class="section-wrap" id="temas">
       <div class="planner-heading" style="margin-left:0;max-width:760px">
-        <p class="eyebrow">Guía de temas</p>
-        <h2>Temas de Plaza Colón y Alberdi</h2>
+        <p class="eyebrow">{en ? 'Topic guides' : 'Guía de temas'}</p>
+        <h2>{en ? 'Plaza Colón and Alberdi guides' : 'Temas de Plaza Colón y Alberdi'}</h2>
         <p class="lead">
-          Profundizá en el transporte, la historia, los alrededores, dónde comer y las rutas con
-          estas guías independientes sobre la plaza y el barrio.
+          {en ? 'Explore transport, local history, nearby places, food and walking routes in and around Plaza Colón.' : 'Profundizá en el transporte, la historia, los alrededores, dónde comer y las rutas con estas guías independientes sobre la plaza y el barrio.'}
         </p>
       </div>
       <div class="topic-groups">
@@ -27,7 +26,7 @@ const groups = locale === 'es' ? topicsByCategory() : [];
             <ul>
               {g.items.map((t) => (
                 <li>
-                  <a href={`/${t.category}/${t.slug}/`}>{t.title}</a>
+                  <a href={topicHref(`/${t.category}/${t.slug}/`, locale)}>{t.title}</a>
                 </li>
               ))}
             </ul>

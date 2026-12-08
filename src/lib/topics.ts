@@ -1,6 +1,6 @@
 /**
  * Central registry for Plaza Colón / Alberdi long-tail topic pages.
- * Each entry is a self-contained Spanish page (es only, per the 2026-10-30 SEO plan).
+ * Spanish source content for the bilingual topic guides.
  * Adding a new batch means appending entries here; the catch-all route
  * src/pages/[category]/[slug].astro and the homepage TopicLinks pick them up automatically.
  */

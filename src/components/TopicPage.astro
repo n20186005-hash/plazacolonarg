@@ -1,19 +1,25 @@
 ---
+import { topicCategoryLabel, topicHref, type TopicLocale } from '../lib/topic-locales';
+import englishPlaces from '../data/topic-places-en.json';
 import { TOPIC_PLACES } from '../data/topic-places';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 import SiteFooter from './SiteFooter.astro';
-import { CATEGORY_LABELS, TOPIC_SOURCE, type Topic } from '../lib/topics';
+import { TOPIC_SOURCE, type Topic } from '../lib/topics';
 
 interface Props {
   topic: Topic;
+  locale?: TopicLocale;
 }
-const { topic } = Astro.props;
+const { topic, locale = 'es' } = Astro.props;
+const select = (es: string, en: string) => locale === 'en' ? en : es;
+const home = select('/', '/en/');
 const site = Astro.site ?? new URL('https://plazacolonarg.com');
 const url = new URL(Astro.url.pathname, site);
 const canonical = url.href;
-const categoryLabel = CATEGORY_LABELS[topic.category];
-const place = TOPIC_PLACES[topic.slug];
+const categoryLabel = topicCategoryLabel(topic.category, locale);
+const places: typeof TOPIC_PLACES = locale === 'en' ? englishPlaces : TOPIC_PLACES;
+const place = places[topic.slug];
 const destination = place ? `${place.name}, ${place.address}, Córdoba, Argentina` : '';
 const map = place?.rating ? place.source : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
 
@@ -24,7 +30,7 @@ const jsonLd = {
   url: canonical,
   name: topic.metaTitle,
   description: topic.metaDescription,
-  inLanguage: 'es-AR',
+  inLanguage: select('es-AR', 'en'),
   isPartOf: { '@type': 'WebSite', '@id': new URL('/#website', site).href },
   about: place && !place.rating ? {
     '@type': 'Place',
@@ -38,7 +44,7 @@ const jsonLd = {
   breadcrumb: {
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Inicio', item: new URL('/', site).href },
+      { '@type': 'ListItem', position: 1, name: select('Inicio', 'Home'), item: new URL(home, site).href },
       { '@type': 'ListItem', position: 2, name: topic.title, item: canonical },
     ],
   },
@@ -48,16 +54,15 @@ const jsonLd = {
 <BaseLayout
   title={topic.metaTitle}
   description={topic.metaDescription}
-  locale="es"
+  {locale}
   faqItems={topic.faqs.map((f) => ({ question: f.question, answer: f.answer }))}
-  enHreflang={false}
 >
   <div id="top"></div>
-  <SiteHeader locale="es" alternateHref="/en/" />
+  <SiteHeader {locale} />
   <main id="content" class="visitor-guide">
     <article class="section-wrap topic-page">
-      <nav class="breadcrumb" aria-label="Ruta de navegación">
-        <a href="/">Inicio</a>
+      <nav class="breadcrumb" aria-label={select('Ruta de navegación', 'Breadcrumb')}>
+        <a href={home}>{select('Inicio', 'Home')}</a>
         <span aria-hidden="true">›</span>
         <span>{categoryLabel}</span>
         <span aria-hidden="true">›</span>
@@ -67,20 +72,20 @@ const jsonLd = {
       <p class="category-badge">{categoryLabel}</p>
       <h1>{topic.title}</h1>
       <p class="lead">{topic.lead}</p>
-      {place?.photo && <p><img src={place.photo} alt={place.name} width="760" loading="lazy" style="max-width:100%;height:auto" /> <a href={place.source}>Fuente de la fotografía</a></p>}
+      {place?.photo && <p><img src={place.photo} alt={place.name} width="760" loading="lazy" style="max-width:100%;height:auto" /> <a href={place.source}>{select('Fuente de la fotografía', 'Photograph source')}</a></p>}
       {place && (
         <section>
-          <h2>Datos de visita</h2>
+          <h2>{select('Datos de visita', 'Visit information')}</h2>
           <dl class="topic-facts">
-            <div><dt>Ubicación</dt><dd>{place.address}, Córdoba</dd></div>
-            {place.operator && <div><dt>Gestión</dt><dd>{place.operator}</dd></div>}
-            {place.hours && <div><dt>Horarios</dt><dd>{place.hours}</dd></div>}
-            {place.admission && <div><dt>Entrada</dt><dd>{place.admission}</dd></div>}
-            {place.rating && <div><dt>Valoración</dt><dd>{place.rating}</dd></div>}
+            <div><dt>{select('Ubicación', 'Location')}</dt><dd>{place.address}, Córdoba</dd></div>
+            {place.operator && <div><dt>{select('Gestión', 'Managed by')}</dt><dd>{place.operator}</dd></div>}
+            {place.hours && <div><dt>{select('Horarios', 'Hours')}</dt><dd>{place.hours}</dd></div>}
+            {place.admission && <div><dt>{select('Entrada', 'Admission')}</dt><dd>{place.admission}</dd></div>}
+            {place.rating && <div><dt>{select('Valoración', 'Rating')}</dt><dd>{place.rating}</dd></div>}
           </dl>
-          <h3>Cómo llegar</h3>
+          <h3>{select('Cómo llegar', 'Getting here')}</h3>
           <p>{place.transport}</p>
-          <p><a href={map}>Ubicación y reseñas en Google Maps</a> · <a href={place.source}>Información del lugar</a></p>
+          <p><a href={map}>{select('Ubicación y reseñas en Google Maps', 'Location and reviews on Google Maps')}</a> · <a href={place.source}>{select('Información del lugar', 'Visitor information')}</a></p>
         </section>
       )}
 
@@ -114,7 +119,7 @@ const jsonLd = {
       }
 
       <section id="faq">
-        <h2>Preguntas frecuentes</h2>
+        <h2>{select('Preguntas frecuentes', 'Frequently asked questions')}</h2>
         <div class="faq-list">
           {
             topic.faqs.map((f) => (
@@ -128,24 +133,23 @@ const jsonLd = {
       </section>
 
       <section class="related-topics">
-        <h2>Temas relacionados</h2>
-        <p><a href="/#atractivos-cordoba">Más lugares para visitar desde Plaza Colón</a></p>
+        <h2>{select('Temas relacionados', 'Related guides')}</h2>
+        <p><a href={home + '#atractivos-cordoba'}>{select('Más lugares para visitar desde Plaza Colón', 'More places to visit from Plaza Colón')}</a></p>
         <ul>
-          {topic.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}
+          {topic.related.map((r) => <li><a href={topicHref(r.href, locale)}>{r.label}</a></li>)}
         </ul>
       </section>
 
       <section class="source-note">
-        <h2>Fuentes y fecha</h2>
+        <h2>{select('Fuentes y fecha', 'Sources and date')}</h2>
         <p>
-          Información revisada en {topic.updated}. La valoración de Google Maps es una referencia de
-          terceros, no una puntuación recogida por esta guía, y puede cambiar. Fuente municipal:
-          <a href={TOPIC_SOURCE}>Turismo Córdoba · Plaza Colón</a>. Esta es una guía de visita
-          independiente y sin fines de lucro; no representa al municipio ni a los comercios citados.
+          {select(`Información revisada en ${topic.updated}. La valoración de Google Maps es una referencia de terceros, no una puntuación recogida por esta guía, y puede cambiar. Fuente municipal:`, `Information reviewed on ${topic.updated}. The Google Maps rating comes from a third party, was not collected by this guide, and may change. Municipal source:`)}
+          <a href={TOPIC_SOURCE}>Turismo Córdoba · Plaza Colón</a>.
+          {select('Esta es una guía de visita independiente y sin fines de lucro; no representa al municipio ni a los comercios citados.', 'This independent, nonprofit visitor guide does not represent the municipality or the businesses listed.') }
         </p>
       </section>
     </article>
   </main>
-  <SiteFooter locale="es" />
+  <SiteFooter {locale} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
 </BaseLayout>
