@@ -23,6 +23,11 @@ export interface Attraction {
   address: string;
   far: boolean;
   source?: string;
+  googleMaps?: {
+    cid: string;
+    placeId?: string;
+    rating?: { score: number; reviewCount: number; checkedOn: string };
+  };
   photo?: { src: string; source: string; width: number; height: number };
   es: AttractionCopy;
   en: AttractionCopy;

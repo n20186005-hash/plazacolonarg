@@ -14,8 +14,20 @@ const content = place[locale];
 const district = en ? ({ Centro: 'Downtown', 'Centro Histórico': 'Historic center', 'Zona noroeste': 'Northwest Córdoba' }[place.district] ?? place.district) : place.district;
 const title = select(`${place.name} en Córdoba: visita y cómo llegar`, `${place.name}, Córdoba: visitor guide and directions`);
 const destination = `${place.mapName ?? place.name}, ${place.address}, Córdoba, Argentina`;
-const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
-const directions = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Plaza Colón, Alberdi, Córdoba, Argentina')}&destination=${encodeURIComponent(destination)}&travelmode=${place.far ? 'transit' : 'walking'}`;
+const listing = place.googleMaps;
+const searchMap = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
+const map = listing?.placeId
+  ? `${searchMap}&query_place_id=${encodeURIComponent(listing.placeId)}`
+  : listing ? `https://www.google.com/maps?cid=${encodeURIComponent(listing.cid)}` : searchMap;
+const rating = listing?.rating;
+const numberLocale = en ? 'en' : 'es-AR';
+const score = rating && new Intl.NumberFormat(numberLocale, { minimumFractionDigits: 1 }).format(rating.score);
+const reviews = rating && new Intl.NumberFormat(numberLocale).format(rating.reviewCount);
+const ratingDate = rating && new Intl.DateTimeFormat(numberLocale, {
+  dateStyle: 'long', timeZone: 'UTC',
+}).format(new Date(rating.checkedOn + 'T00:00:00Z'));
+const reviewLabel = rating?.reviewCount === 1 ? select('reseña', 'review') : select('reseñas', 'reviews');
+const directions = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Plaza Colón, Alberdi, Córdoba, Argentina')}&destination=${encodeURIComponent(destination)}&travelmode=${place.far ? 'transit' : 'walking'}${listing?.placeId ? '&destination_place_id=' + encodeURIComponent(listing.placeId) : ''}`;
 const photo = place.photo;
 const source = place.source ?? photo?.source ?? 'https://turismo.cordoba.gob.ar/que-hacer-en-cordoba-capital/atractivos/';
 const districtStops = ATTRACTIONS.filter((other) => other.district === place.district);
@@ -70,6 +82,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
       <h1>{place.name}</h1>
       <p class="lead">{content.context}</p>
       <p>{district} · {content.hours}</p>
+      {rating && <p><a href={map}>Google Maps · <strong>{score} / 5</strong> · {reviews} {reviewLabel}</a></p>}
       <a class="button button-bronze" href={map}>{select('Ubicación en Google Maps', 'Location on Google Maps')}</a>
       <section id="gestion" class="attraction-management">
         <h2>{select(`Sobre ${place.name}`, `About ${place.name}`)}</h2>
@@ -113,6 +126,10 @@ const schema = { '@context': 'https://schema.org', '@graph': [attraction, breadc
       </section>
       <section>
         <h2>{select('Opiniones de visitantes', 'Visitor reviews')}</h2>
+        {rating && <p>
+          <strong>{score} / 5</strong> · {reviews} {reviewLabel} · Google Maps
+          <br /><time datetime={rating.checkedOn}>{select('Consultado el', 'Checked on')} {ratingDate}</time>
+        </p>}
         <p><a href={map}>{select('Ver valoración y reseñas en Google Maps', 'See ratings and reviews on Google Maps')}</a></p>
       </section>
       <section id="faq">

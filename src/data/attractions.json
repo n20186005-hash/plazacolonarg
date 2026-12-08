@@ -39,6 +39,15 @@
       "features": "The water organizes the promenade and frames the courthouse beyond it.",
       "routeEnd": "Circle the pond first and leave via Caseros to cross toward Plaza de la Intendencia.",
       "visitTip": "Allow 20–30 minutes for the pond and the two views of the courthouse."
+    },
+    "googleMaps": {
+      "cid": "1504606559099635917",
+      "placeId": "ChIJKWEZapqYMpQRzUjbmbFv4RQ",
+      "rating": {
+        "score": 4.3,
+        "reviewCount": 14092,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -82,7 +91,16 @@
       "routeEnd": "Cross from the Bolívar side to the memorial and continue along Caseros toward the historic center.",
       "visitTip": "Allow 15–20 minutes for the plaza and memorial; add Sobremonte for a break by the water."
     },
-    "mapName": "Plaza de la Intendencia Héroes de Malvinas"
+    "mapName": "Plaza de la Intendencia Héroes de Malvinas",
+    "googleMaps": {
+      "cid": "351119707959864072",
+      "placeId": "ChIJt9V6D4GiMpQRCCuWmoNt3wQ",
+      "rating": {
+        "score": 4.2,
+        "reviewCount": 19543,
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "slug": "palacio-justicia",
@@ -124,6 +142,15 @@
       "features": "The steps, rows of columns and symmetrical frontage read clearly from Caseros.",
       "routeEnd": "Begin with a head-on view from the square, then move to Bolívar for an angled view.",
       "visitTip": "Allow 10–15 minutes for the exterior. Building access follows court operations."
+    },
+    "googleMaps": {
+      "cid": "2861865231726211003",
+      "placeId": "ChIJi7F5VoCiMpQRu-8U9ENjtyc",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 291,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -209,7 +236,16 @@
       "routeEnd": "Circle the monument and finish at the Cabildo arcade and Pasaje Santa Catalina.",
       "visitTip": "Save 20 minutes for the square; if the Cabildo is open, allow extra time for the museum."
     },
-    "source": "https://turismo.cordoba.gob.ar/circuito-centro-historico/"
+    "source": "https://turismo.cordoba.gob.ar/circuito-centro-historico/",
+    "googleMaps": {
+      "cid": "4864656463509252482",
+      "placeId": "ChIJry8L6wKZMpQRgunGjUe7gkM",
+      "rating": {
+        "score": 4.2,
+        "reviewCount": 58387,
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "slug": "catedral-cordoba",
@@ -251,7 +287,16 @@
       "routeEnd": "View the façade from the square first and then take Pasaje Santa Catalina for the side elevation.",
       "visitTip": "During a service, stay in the forecourt or return between services to see the nave."
     },
-    "source": "https://turismo.cordoba.gob.ar/iglesia-catedral/"
+    "source": "https://turismo.cordoba.gob.ar/iglesia-catedral/",
+    "googleMaps": {
+      "cid": "5506404301731323661",
+      "placeId": "ChIJmSayAqCjMpQRDd9gyomtakw",
+      "rating": {
+        "score": 4.8,
+        "reviewCount": 2124,
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "slug": "cabildo-cordoba",
@@ -293,6 +338,15 @@
       "features": "The arcades tie the building to the square, while the courtyards show its interior layout.",
       "routeEnd": "Walk the length of the arcade, visit the courtyard during museum hours and leave by Pasaje Santa Catalina.",
       "visitTip": "When the museum is closed, the arcade and Santa Catalina side show how the exterior is organized."
+    },
+    "googleMaps": {
+      "cid": "1213008846029861649",
+      "placeId": "ChIJ9dnpQIOiMpQRETMEYR551RA",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 2639,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -335,6 +389,15 @@
       "features": "The courtyards and galleries distinguish circulation spaces from domestic rooms.",
       "routeEnd": "Start at the street corner, locate the entrance passage and follow the courtyards during the visit.",
       "visitTip": "Allow 35–45 minutes to compare courtyards and rooms, plus the walk from the square."
+    },
+    "googleMaps": {
+      "cid": "1038808797174386833",
+      "placeId": "ChIJ7V5xtYGiMpQRkVAh4RiXag4",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 1413,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -377,6 +440,15 @@
       "features": "The exterior masonry contrasts with the wooden vault and altarpiece inside.",
       "routeEnd": "See the façade from Caseros, enter during visits and continue along Trejo toward Monserrat.",
       "visitTip": "With 15 minutes, combine the façade with a short walk along Obispo Trejo."
+    },
+    "googleMaps": {
+      "cid": "17706914211979369691",
+      "placeId": "ChIJaa_mg4OiMpQR25xYGamYu_U",
+      "rating": {
+        "score": 4.8,
+        "reviewCount": 1939,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -419,6 +491,15 @@
       "features": "The portal and tower stand out on Obispo Trejo and differ from the neighboring church's stone frontage.",
       "routeEnd": "Compare the frontage with the Jesuit church, then continue to Duarte Quirós to complete the loop.",
       "visitTip": "This is an active school. Plan any interior visit around its schedule and see the rest from the street."
+    },
+    "googleMaps": {
+      "cid": "16369765973956853154",
+      "placeId": "ChIJHd5Od4SiMpQRon35LWwXLeM",
+      "rating": {
+        "score": 4.7,
+        "reviewCount": 409,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -461,6 +542,15 @@
       "features": "Look at the vaults and stone walls to see how the rooms are supported below street level.",
       "routeEnd": "Enter below street level, walk the open galleries and return via the pedestrian street toward the historic center.",
       "visitTip": "If you want to avoid steps, ask about access before descending; Plaza San Martín is an alternative."
+    },
+    "googleMaps": {
+      "cid": "16883403620960918573",
+      "placeId": "ChIJN6Uqo4KiMpQRLVzrIiTmTeo",
+      "rating": {
+        "score": 4.2,
+        "reviewCount": 2650,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -503,6 +593,15 @@
       "features": "Look at how the common roof, aisles and Oncativo frontage organize the stalls and dining counters.",
       "routeEnd": "Walk a loop past the produce stalls before choosing a counter for lunch.",
       "visitTip": "If lunch is the goal, browse the stalls first and save midday for the counters."
+    },
+    "googleMaps": {
+      "cid": "14543413061620508860",
+      "placeId": "ChIJp5S5eEKZMpQRvKiqDyCV1Mk",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 7565,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -545,6 +644,15 @@
       "features": "The academic-style frontage faces Vélez Sarsfield; at a performance, look for the arrangement of stalls and boxes.",
       "routeEnd": "See the façade from opposite, cross at the corner and head to the box office if attending a performance.",
       "visitTip": "To see the auditorium, choose a performance or an advertised tour and arrive before doors open."
+    },
+    "googleMaps": {
+      "cid": "16674144434282088450",
+      "placeId": "ChIJVcJ4G4SiMpQRAsjwAgV2Zuc",
+      "rating": {
+        "score": 4.8,
+        "reviewCount": 5353,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -587,7 +695,16 @@
       "routeEnd": "Begin on the opposite sidewalk, cross at the corner and inspect the reliefs on the portal.",
       "visitTip": "Combine the exterior with the Buen Pastor fountains and visit the nave outside services."
     },
-    "mapName": "Iglesia del Sagrado Corazón de Jesús de los Capuchinos"
+    "mapName": "Iglesia del Sagrado Corazón de Jesús de los Capuchinos",
+    "googleMaps": {
+      "cid": "6890813918864626146",
+      "placeId": "ChIJT-uCm4-iMpQR4lE-B8AWoV8",
+      "rating": {
+        "score": 4.8,
+        "reviewCount": 6653,
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "slug": "paseo-buen-pastor",
@@ -629,6 +746,15 @@
       "features": "The chapel and galleries frame the fountain plaza, with the Capuchin church as a landmark nearby.",
       "routeEnd": "Walk around the fountains, see the chapel and finish by the Buenos Aires corner.",
       "visitTip": "If you want to see the dancing fountains, time the visit for one of the afternoon shows."
+    },
+    "googleMaps": {
+      "cid": "14587688119454206059",
+      "placeId": "ChIJdyDPY4-iMpQRawhBRg7hcco",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 57303,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -671,6 +797,15 @@
       "features": "The garden and ceremonial entrance frame the French-inspired front; inside, galleries combine art with residential architecture.",
       "routeEnd": "See the frontage from the garden, visit the open galleries and continue to Plaza España afterward.",
       "visitTip": "Allow 45–60 minutes for the house and its art. The municipal directory lists free Wednesday admission."
+    },
+    "googleMaps": {
+      "cid": "181514454355905120",
+      "placeId": "ChIJ5X-dW46iMpQRYIp7PW_ehAI",
+      "rating": {
+        "score": 4.6,
+        "reviewCount": 8590,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -713,6 +848,15 @@
       "features": "The curved façade by Plaza España and the gallery volumes show two scales of the building.",
       "routeEnd": "See the curved frontage first, check the exhibition plan inside and choose the galleries that interest you most.",
       "visitTip": "Check which exhibitions are on before combining the visit with Palacio Ferreyra."
+    },
+    "googleMaps": {
+      "cid": "13637716413568656385",
+      "placeId": "ChIJRxo0_I2iMpQRASRGitLmQr0",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 3495,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -755,6 +899,15 @@
       "features": "The ramp links gallery levels for comparison of fossils, minerals and wildlife specimens.",
       "routeEnd": "After reception, follow the ramp and pause to compare the sizes of the fossils.",
       "visitTip": "With children, allow 45–60 minutes and prioritize the fossil section if time is short."
+    },
+    "googleMaps": {
+      "cid": "4469821659517432340",
+      "placeId": "ChIJoQDAiJGiMpQRFDLiAB7_Bz4",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 6459,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -797,6 +950,15 @@
       "features": "The concrete reliefs and circular plan contrast with the museum façades around the perimeter.",
       "routeEnd": "Follow the pedestrian edge, look at the reliefs and exit toward Poeta Lugones for the Caraffa Museum.",
       "visitTip": "Allow 15–25 minutes for the square; the underground museum has separate hours and takes additional time."
+    },
+    "googleMaps": {
+      "cid": "13906499687396219510",
+      "placeId": "ChIJkROG342iMpQRdhpVMMnP_cA",
+      "rating": {
+        "score": 4.1,
+        "reviewCount": 25587,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -839,6 +1001,15 @@
       "features": "The lake, slopes and tree-lined walks reveal the terrain as the city recedes.",
       "routeEnd": "Start on Deodoro Roca, continue to the lakeshore and return on a higher path for a different view.",
       "visitTip": "Allow at least 45 minutes for the lake and a relaxed return; the surrounding museums are separate stops."
+    },
+    "googleMaps": {
+      "cid": "15803121511398561161",
+      "placeId": "ChIJN6i2hZSiMpQRidU-PUn3T9s",
+      "rating": {
+        "score": 4.3,
+        "reviewCount": 44659,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -881,6 +1052,15 @@
       "features": "The spiral silhouette changes as you circle the esplanade and serves as a landmark between the museums and park.",
       "routeEnd": "See the tower from the avenue, walk to the esplanade and change angles toward the park edge.",
       "visitTip": "This is a 10–15 minute exterior stop between Plaza España and Parque Sarmiento."
+    },
+    "googleMaps": {
+      "cid": "2204170829678468947",
+      "placeId": "ChIJC1_SsQWjMpQRU19D_7DJlh4",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 270,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -923,6 +1103,15 @@
       "features": "The narrow lanes and low frontage bring workshops, stalls and neighborhood cafés close together.",
       "routeEnd": "Enter from Belgrano, browse the Revol stalls and exit toward La Cañada.",
       "visitTip": "Check the fair day if shopping is your goal; you can walk the lane for the architecture outside fair hours."
+    },
+    "googleMaps": {
+      "cid": "11620179561129226407",
+      "placeId": "ChIJl7GjNIaiMpQRp7Bcl74rQ6E",
+      "rating": {
+        "score": 4.6,
+        "reviewCount": 7376,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -965,6 +1154,15 @@
       "features": "The domes stand above the block and show where the building was adapted to house instruments.",
       "routeEnd": "Read the building from the street and follow the interior circuit on a scheduled tour.",
       "visitTip": "If observing is your goal, choose a date from the university program first and read its entry instructions."
+    },
+    "googleMaps": {
+      "cid": "5417250033098868444",
+      "placeId": "ChIJxXLqhH6iMpQR3MZUCjTwLUs",
+      "rating": {
+        "score": 4.6,
+        "reviewCount": 2975,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1007,6 +1205,15 @@
       "features": "From Deán Funes, the towers, portal and dome rise clearly above the street.",
       "routeEnd": "View the corner first, cross to see the portal and continue downtown toward the Jesuit Block.",
       "visitTip": "The exterior stop takes about 15 minutes and fits before continuing into the historic center."
+    },
+    "googleMaps": {
+      "cid": "4859294194014420620",
+      "placeId": "ChIJORsiT4KiMpQRjP5Y5VKub0M",
+      "rating": {
+        "score": 4.6,
+        "reviewCount": 1651,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1049,6 +1256,15 @@
       "features": "Look up from the Rivadavia corner to appreciate the portal and the paired towers.",
       "routeEnd": "See the frontage on arrival, cross the pedestrian street and approach the portal if access is open.",
       "visitTip": "See the façade first. If the church is open between services, save a few extra minutes for the nave."
+    },
+    "googleMaps": {
+      "cid": "201883498539111668",
+      "placeId": "ChIJLUDQ0JyiMpQR9NRv6Pg7zQI",
+      "rating": {
+        "score": 4.7,
+        "reviewCount": 582,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1091,6 +1307,15 @@
       "features": "At Buenos Aires and Entre Ríos, the church frontage is best read as part of a narrow-street corner.",
       "routeEnd": "View the portal from Entre Ríos, turn along Buenos Aires and enter the nave only during visiting hours.",
       "visitTip": "For a quick outing from Plaza San Martín, spend 10–15 minutes outside and return along Entre Ríos."
+    },
+    "googleMaps": {
+      "cid": "10801281227036945608",
+      "placeId": "ChIJk_hQ7EijMpQRyOyhYAzc5ZU",
+      "rating": {
+        "score": 4.8,
+        "reviewCount": 33,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1133,6 +1358,15 @@
       "features": "Its compact convent frontage, smaller in scale than nearby monumental churches, follows the pedestrian street.",
       "routeEnd": "Walk along the frontage to the corner and continue on Deán Funes while respecting enclosed convent access.",
       "visitTip": "Allow 10–15 minutes for this exterior stop on a historic-center walk."
+    },
+    "googleMaps": {
+      "cid": "16739840712170343780",
+      "placeId": "ChIJAUBED4OiMpQRZA2JrW_cT-g",
+      "rating": {
+        "score": 4.7,
+        "reviewCount": 159,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1175,6 +1409,15 @@
       "features": "Walkways, water and interpretive signs make the transitions between habitats easy to follow.",
       "routeEnd": "Read the entrance map, follow the native flora trail and choose a second habitat if time allows.",
       "visitTip": "Allow 45–75 minutes for two habitats and check seasonal opening hours before heading west."
+    },
+    "googleMaps": {
+      "cid": "4614013743269252681",
+      "placeId": "ChIJoUIWcSmfMpQRSY5VrA1FCEA",
+      "rating": {
+        "score": 4.5,
+        "reviewCount": 10555,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1217,6 +1460,15 @@
       "features": "Open paths alternate between wooded stretches and crossings near the river.",
       "routeEnd": "From the entrance, make a short loop on open paths and return to the same gate for onward transport.",
       "visitTip": "On match days, check park hours before leaving; the stadium has separate entry controls."
+    },
+    "googleMaps": {
+      "cid": "4353219129899609631",
+      "placeId": "ChIJzVyu79KeMpQRH-4Z-7u9aTw",
+      "rating": {
+        "score": 4.7,
+        "reviewCount": 17475,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1258,6 +1510,15 @@
       "features": "The stadium bowl and scale of the stands can be seen from the Cárcano perimeter.",
       "routeEnd": "For a match, locate your gate and a meeting point first; for an exterior visit use the open pedestrian perimeter.",
       "visitTip": "On match days, allow time for ticket checks. Choose a non-event day for an exterior walk."
+    },
+    "googleMaps": {
+      "cid": "5960929908199168447",
+      "placeId": "ChIJSe4WRcyeMpQRv5k2TSt6uVI",
+      "rating": {
+        "score": 4.6,
+        "reviewCount": 36060,
+        "checkedOn": "2026-12-08"
+      }
     }
   },
   {
@@ -1300,6 +1561,15 @@
       "features": "Paths and open spaces restore views toward the river and General Paz bridge.",
       "routeEnd": "Enter from General Paz, follow the inner paths and return along the river before crossing downtown.",
       "visitTip": "Allow 25–35 minutes for the inner park and a view from the bridge approach."
+    },
+    "googleMaps": {
+      "cid": "34550864544424780",
+      "placeId": "ChIJ68tHRHqYMpQRTGPaB9S_egA",
+      "rating": {
+        "score": 4.1,
+        "reviewCount": 12450,
+        "checkedOn": "2026-12-08"
+      }
     }
   }
 ]
