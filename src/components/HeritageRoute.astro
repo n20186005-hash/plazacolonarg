@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import { ATTRACTIONS, attractionPath } from '../data/attractions';
+
+interface Props { locale: 'es' | 'en'; }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const home = en ? '/en/' : '/';
+const title = en ? 'Plaza Colón to the Jesuit Block: a half-day walk in Córdoba' : 'De Plaza Colón a la Manzana Jesuítica: ruta a pie de medio día';
+const description = en
+  ? 'Walk from Alberdi to central Córdoba via Paseo Sobremonte and Plaza San Martín. Plan each stop, find the entrances and choose open-air alternatives.'
+  : 'Caminá de Alberdi al centro de Córdoba por Paseo Sobremonte y Plaza San Martín. Ubicá cada entrada, calculá las paradas y elegí alternativas al aire libre.';
+const photo = ATTRACTIONS.find((place) => place.slug === 'plaza-san-martin')?.photo;
+const photoAlt = en ? 'Equestrian monument and Cathedral at Plaza San Martín' : 'Monumento ecuestre y Catedral en Plaza San Martín';
+const campus = 'https://www.museohistorico.unc.edu.ar/';
+const tourism = 'https://turismo.cordoba.gob.ar/museos/';
+const landmarks = [
+  {
+    name: 'Plaza Colón', where: 'Av. Colón y Rodríguez Peña, Alberdi', time: '20–25 min',
+    access: en ? 'Meet on the Plaza Colón side of the Avenida Colón and Rodríguez Peña crossing. Walk in from the corner and circle the fountain before heading downtown.' : 'Encontrate del lado de la plaza en el cruce de avenida Colón y Rodríguez Peña. Entrá por la esquina y rodeá la fuente antes de salir hacia el centro.',
+    next: en ? 'Follow Avenida Colón east to La Cañada. Turn south along the channel to Caseros, then head west toward the courthouse and Paseo Sobremonte.' : 'Caminá hacia el este por avenida Colón hasta La Cañada. Seguí el cauce hacia el sur hasta Caseros y girá al oeste hacia Tribunales y el Paseo Sobremonte.',
+    fallback: en ? 'If an area of the square is fenced off, see the trees and fountains from the open paths. If access is blocked, continue to La Cañada and pause at the Caseros crossing.' : 'Si hay un sector vallado, mirá la arboleda y las fuentes desde los senderos habilitados. Si el acceso está cerrado, seguí hasta La Cañada y hacé la pausa en el cruce de Caseros.',
+    links: [[en ? 'Plaza Colón visitor guide' : 'Guía de Plaza Colón', home]],
+  },
+  {
+    name: 'Paseo Sobremonte', where: 'Bolívar y Caseros, Centro', time: '20–30 min',
+    access: en ? 'Approach from the Caseros and Bolívar corner on the courthouse side. Follow the public paths around the pond and look back toward the courthouse façade.' : 'Acercate por la esquina de Caseros y Bolívar, del lado de Tribunales. Rodeá el estanque por los senderos y mirá hacia la fachada del Palacio de Justicia.',
+    next: en ? 'Return to Caseros and walk east across La Cañada. Continue to Independencia and turn north toward Plaza San Martín.' : 'Volvé a Caseros y caminá hacia el este. Cruzá La Cañada, seguí hasta Independencia y girá al norte hacia Plaza San Martín.',
+    fallback: en ? 'If work blocks the paths around the pond, cross Caseros at the marked crossing and use the open space at Plaza de la Intendencia for your break.' : 'Si hay obras alrededor del estanque, cruzá Caseros por el paso peatonal y hacé la pausa en la explanada de Plaza de la Intendencia.',
+    links: [['Paseo Sobremonte', attractionPath('paseo-sobremonte', locale)], ['Plaza de la Intendencia', attractionPath('plaza-intendencia', locale)]],
+  },
+  {
+    name: 'Plaza San Martín', where: 'Independencia y Rosario de Santa Fe, Centro', time: '35–50 min',
+    access: en ? 'Enter the square from Independencia. The Cathedral forecourt is at Independencia 80 and the Cabildo entrance is at Independencia 30. See the two façades from the square before deciding whether to go inside.' : 'Entrá a la plaza desde Independencia. El atrio de la Catedral queda a la altura del 80 y el ingreso al Cabildo está en Independencia 30. Mirá ambas fachadas desde la plaza y elegí si querés entrar.',
+    next: en ? 'Walk south on Independencia to Caseros, then turn west and follow Caseros to Obispo Trejo.' : 'Bajá por Independencia hasta Caseros, girá al oeste y seguí por Caseros hasta Obispo Trejo.',
+    fallback: en ? 'If the Cabildo is closed or the Cathedral is holding a service, walk across the square to view the arcades and towers from outside and allow more time for the Jesuit Block.' : 'Si el Cabildo está cerrado o hay un oficio en la Catedral, recorré la plaza para mirar desde afuera la recova y las torres. Guardá el tiempo restante para la Manzana Jesuítica.',
+    links: [['Plaza San Martín', attractionPath('plaza-san-martin', locale)], ['Cabildo', attractionPath('cabildo-cordoba', locale)], ['Catedral de Córdoba', attractionPath('catedral-cordoba', locale)]],
+  },
+  {
+    name: 'Manzana Jesuítica', where: 'Obispo Trejo y Caseros, Centro', time: '50–75 min',
+    access: en ? 'Start at Obispo Trejo and Caseros for the Iglesia de la Compañía. Use Obispo Trejo 242 for the UNC Historical Museum and continue to number 294 for the Colegio Nacional de Monserrat frontage. Check the university’s schedule in advance if you want a guided visit in English.' : 'Empezá en Obispo Trejo y Caseros frente a la Iglesia de la Compañía. Entrá al Museo Histórico de la UNC por Obispo Trejo 242 y seguí hasta el 294 para ver la portada del Colegio Nacional de Monserrat. Consultá antes la agenda de la universidad si querés una visita guiada en inglés.',
+    next: en ? 'Finish at Duarte Quirós. If you are walking back to Alberdi, use Vélez Sarsfield and Avenida Colón and allow extra time beyond the one-way itinerary.' : 'Terminá en Duarte Quirós. Si volvés a Alberdi a pie, usá Vélez Sarsfield y avenida Colón y sumá ese tiempo al recorrido de ida.',
+    fallback: en ? 'If the museum and church are closed, make an exterior loop via Caseros, Vélez Sarsfield, Duarte Quirós and Obispo Trejo. Stop at the Monserrat entrance and the church corner to compare their façades.' : 'Si el museo y la iglesia están cerrados, rodeá la manzana por Caseros, Vélez Sarsfield, Duarte Quirós y Obispo Trejo. Compará las fachadas desde la portada del Monserrat y la esquina de la iglesia.',
+    links: [[en ? 'UNC Historical Museum and visits' : 'Museo Histórico de la UNC y visitas', campus], ['Iglesia de la Compañía', attractionPath('iglesia-compania', locale)], ['Colegio Nacional de Monserrat', attractionPath('colegio-monserrat', locale)]],
+  },
+];
+const map = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
+  api: '1', origin: 'Plaza Colón, Alberdi, Córdoba, Argentina',
+  waypoints: 'Paseo Sobremonte, Córdoba, Argentina|Plaza San Martín, Córdoba, Argentina',
+  destination: 'Manzana Jesuítica, Obispo Trejo, Córdoba, Argentina', travelmode: 'walking',
+}).toString();
+const faqItems = en ? [
+  { question: 'Where does the half-day walk start?', answer: 'Meet at the corner of Avenida Colón and Rodríguez Peña in Alberdi, on the Plaza Colón side of the crossing.' },
+  { question: 'How long does the itinerary take?', answer: 'Allow roughly 3–4 hours one way, including 35–45 minutes of walking between stops and time for a short break. Add time for the return walk or a long guided visit.' },
+  { question: 'Which stop can I shorten?', answer: 'If you have a museum slot to catch, walk past the Sobremonte pond without circling it and visit the Cathedral and Cabildo from Plaza San Martín.' },
+  { question: 'What can I see if the interiors are closed?', answer: 'Keep the four outdoor stops. See the Cabildo arcades from Plaza San Martín and walk the Jesuit Block perimeter from Caseros to Duarte Quirós.' },
+  { question: 'Where can I find guided tours in English?', answer: 'Check the UNC Historical Museum program and reserve the English-language tour in advance.' },
+] : [
+  { question: '¿Dónde empieza la ruta de medio día?', answer: 'Encontrate en avenida Colón y Rodríguez Peña, en Alberdi, del lado de la plaza.' },
+  { question: '¿Cuánto tarda el recorrido?', answer: 'Calculá unas 3–4 horas de ida, con 35–45 minutos de caminata entre paradas y una pausa breve. Sumá tiempo para el regreso o una visita guiada larga.' },
+  { question: '¿Qué parada puedo acortar?', answer: 'Si tenés turno en el museo, pasá por el estanque de Sobremonte sin rodearlo y mirá la Catedral y el Cabildo desde Plaza San Martín.' },
+  { question: '¿Qué puedo ver si los interiores están cerrados?', answer: 'Hacé las cuatro paradas exteriores. Mirá la recova del Cabildo desde Plaza San Martín y rodeá la Manzana Jesuítica desde Caseros hasta Duarte Quirós.' },
+  { question: '¿Dónde se consiguen visitas guiadas en inglés?', answer: 'Consultá la agenda del Museo Histórico de la UNC y reservá con anticipación el recorrido en inglés.' },
+];
+---
+<BaseLayout {title} {description} {locale} {faqItems} socialImage={photo && { src: photo.src, alt: photoAlt }}>
+  <div id="top"></div>
+  <SiteHeader {locale} />
+  <main id="content" class="visitor-guide">
+    <article class="section-wrap topic-page">
+      <nav class="breadcrumb" aria-label={en ? 'Breadcrumb' : 'Ruta de navegación'}>
+        <a href={home}>{en ? 'Home' : 'Inicio'}</a><span aria-hidden="true">›</span><span aria-current="page">{en ? 'Half-day walk' : 'Ruta de medio día'}</span>
+      </nav>
+      <h1>{title}</h1>
+      <p class="lead">{description}</p>
+      <p><strong>{en ? '3–4 hours one way' : '3–4 horas de ida'}</strong> · {en ? '35–45 minutes walking between stops. Fix your museum time first and fit the outdoor stops around it.' : '35–45 minutos a pie entre paradas. Elegí primero el horario del museo y acomodá las paradas al aire libre.'}</p>
+      <a class="button button-bronze" href={map}>{en ? 'Open walking route in Google Maps' : 'Abrir ruta a pie en Google Maps'}</a>
+      {photo && <figure class="route-photo">
+        <img src={photo.src} alt={photoAlt} width={photo.width} height={photo.height} />
+        <figcaption><a href={photo.source}>{en ? 'Photograph source' : 'Fuente de la fotografía'}</a></figcaption>
+      </figure>}
+      <section>
+        <h2>{en ? 'Four stops, from Alberdi to the historic center' : 'Cuatro paradas, de Alberdi al centro histórico'}</h2>
+        <ol>
+          {landmarks.map((stop) => (
+            <li>
+              <h3>{stop.name} · {stop.time}</h3>
+              <p><strong>{en ? 'Entrance or meeting point' : 'Entrada o punto de encuentro'}</strong> · {stop.where}. {stop.access}</p>
+              <p><strong>{en ? 'On foot' : 'A pie'}</strong> · {stop.next}</p>
+              <p><strong>{en ? 'If access is closed' : 'Si el acceso está cerrado'}</strong> · {stop.fallback}</p>
+              <ul>{stop.links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <section id="faq">
+        <h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
+        <div class="faq-list">
+          {faqItems.map(({ question, answer }) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+        </div>
+      </section>
+      <section>
+        <h2>{en ? 'Museum hours and guided visits' : 'Horarios de museos y visitas guiadas'}</h2>
+        <ul>
+          <li><a href={tourism}>{en ? 'Municipal museum directory' : 'Directorio municipal de museos'}</a></li>
+          <li><a href={campus}>{en ? 'UNC Historical Museum' : 'Museo Histórico de la UNC'}</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <SiteFooter {locale} />
+</BaseLayout>
+
+<style>
+  .route-photo { margin: 1.75rem 0; }
+  .route-photo img { width: 100%; height: auto; }
+</style>

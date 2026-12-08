@@ -1,4 +1,5 @@
 ---
+import { heritageRoutePath } from '../data/heritage-route';
 import { ATTRACTIONS, attractionPath } from '../data/attractions';
 interface Props { locale: 'es' | 'en'; }
 const { locale } = Astro.props;
@@ -7,6 +8,7 @@ const districts = [...new Set(ATTRACTIONS.map((place) => place.district))];
 ---
 <section class="section-wrap" id="atractivos-cordoba">
   <h2>{en ? 'Places to visit from Plaza Colón' : 'Qué visitar desde Plaza Colón'}</h2>
+  <p><a href={heritageRoutePath(locale)}>{en ? 'Half-day walk from Plaza Colón to the Jesuit Block' : 'Ruta a pie de medio día de Plaza Colón a la Manzana Jesuítica'}</a></p>
   <div class="topic-groups">
     {districts.map((district) => (
       <div class="topic-group">
