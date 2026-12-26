@@ -1,73 +1,10 @@
 ---
-/**
- * Server-rendered current conditions + 7-day outlook for Plaza Colón, Córdoba.
- * Data is fetched on the server (src/lib/weather.ts) and cached; the visitor only
- * sees practical model-based guidance with source and query time.
- */
-import { getWeather } from '../lib/weather';
-
 interface Props { locale: 'es' | 'en'; }
 const { locale } = Astro.props;
 const en = locale === 'en';
-const w = await getWeather(locale);
-
-const tf = new Intl.DateTimeFormat(en ? 'en-US' : 'es-AR', {
-  weekday: 'short',
-  day: 'numeric',
-  month: 'short',
-  timeZone: 'America/Argentina/Buenos_Aires',
-});
-
 const labels = en
-  ? {
-      eyebrow: 'Córdoba weather',
-      title: 'Is it a good day',
-      em: 'to visit?',
-      now: 'Right now',
-      feels: 'Feels like',
-      humidity: 'Humidity',
-      wind: 'Wind',
-      precip: 'Rain today',
-      uv: 'UV maximum today',
-      riskTitle: 'Heads-up',
-      forecast: 'Next 7 days',
-      today: 'Today',
-      kmh: 'km/h',
-      outfit: 'What to wear',
-      activity: 'How to make the most of it',
-      items: 'Bring with you',
-      updated: 'Query time (Córdoba):',
-      unavailable: 'Live conditions are not available right now; check the local forecast before you head out.',
-    }
-  : {
-      eyebrow: 'Clima en Córdoba',
-      title: '¿Hace buen día',
-      em: 'para visitar?',
-      now: 'En este momento',
-      feels: 'Sensación',
-      humidity: 'Humedad',
-      wind: 'Viento',
-      precip: 'Lluvia hoy',
-      uv: 'UV máximo de hoy',
-      riskTitle: 'Aviso',
-      forecast: 'Próximos 7 días',
-      today: 'Hoy',
-      kmh: 'km/h',
-      outfit: 'Para vestir',
-      activity: 'Cómo aprovechar',
-      items: 'Llevá con vos',
-      updated: 'Hora de consulta (Córdoba):',
-      unavailable: 'Las condiciones en vivo no están disponibles ahora; consultá el pronóstico local antes de salir.',
-    };
-
-const fmtWeekday = (iso: string) => {
-  const parts = tf.formatToParts(new Date(`${iso}T12:00:00Z`));
-  const get = (t: string) => parts.find((p) => p.type === t)?.value ?? '';
-  const wk = get('weekday');
-  const day = get('day');
-  const mon = get('month');
-  return { wk: en ? wk : wk.replace('.', ''), day, mon: en ? mon : mon.replace('.', '') };
-};
+  ? { eyebrow: 'Córdoba weather', title: 'Is it a good day', em: 'to visit?' }
+  : { eyebrow: 'Clima en Córdoba', title: '¿Hace buen día', em: 'para visitar?' };
 ---
 
 <section id="weather" class="weather-section section-wrap" aria-labelledby="weather-title">
@@ -77,76 +14,10 @@ const fmtWeekday = (iso: string) => {
     <h2 id="weather-title">{labels.title}<br /><em>{labels.em}</em></h2>
   </div>
 
-  {
-    w.ok && w.current && w.advice ? (
-      <>
-        {w.advice.risks.length > 0 && (
-          <div class="weather-risk" role="alert">
-            <span class="wr-badge" aria-hidden="true">⚠️</span>
-            <div>
-              <p class="wr-title">{labels.riskTitle}</p>
-              <ul>{w.advice.risks.map((r) => <li>{r}</li>)}</ul>
-            </div>
-          </div>
-        )}
-        <div class="weather-grid">
-          <div class="weather-now">
-            <p class="weather-now-label">{labels.now}</p>
-            <p class="temp">{w.current.temp}°<span>C</span></p>
-            <p class="cond">{w.current.label.icon} {en ? w.current.label.en : w.current.label.es}</p>
-            <div class="weather-meta">
-              <div><span>{labels.feels}</span><b>{w.current.feels}°</b></div>
-              <div><span>{labels.humidity}</span><b>{w.current.humidity}%</b></div>
-              <div><span>{labels.wind}</span><b>{Math.round(w.current.wind * 3.6)} {labels.kmh}</b></div>
-              <div><span>{labels.precip}</span><b>{w.current.precipProb}%</b></div>
-              <div><span>{labels.uv}</span><b>{w.current.uv}</b></div>
-            </div>
-          </div>
-          <div class="weather-forecast">
-            <p class="section-label">{labels.forecast}</p>
-            <div class="weather-days">
-              {w.days.map((d, i) => {
-                const f = fmtWeekday(d.date);
-                return (
-                  <div class="weather-day">
-                    <p class="wd">{i === 0 ? labels.today : `${f.wk}`}</p>
-                    <p class="wdate">{f.day} {f.mon}</p>
-                    <p class="wicon" aria-hidden="true">{d.label.icon}</p>
-                    <p class="wt"><b>{d.max}°</b> {d.min}°</p>
-                    <p class="wp">{labels.precip} {d.precipProb}%</p>
-                  </div>
-                );
-              })}
-            </div>
-            {(w.advice.outfit.length + w.advice.activity.length + w.advice.items.length) > 0 && (
-              <div class="weather-advice">
-                {w.advice.outfit.length > 0 && (
-                  <div class="advice-group">
-                    <p class="ag-title">{labels.outfit}</p>
-                    <div class="chips">{w.advice.outfit.map((s) => <span class="chip">{s}</span>)}</div>
-                  </div>
-                )}
-                {w.advice.activity.length > 0 && (
-                  <div class="advice-group">
-                    <p class="ag-title">{labels.activity}</p>
-                    <div class="chips">{w.advice.activity.map((s) => <span class="chip">{s}</span>)}</div>
-                  </div>
-                )}
-                {w.advice.items.length > 0 && (
-                  <div class="advice-group">
-                    <p class="ag-title">{labels.items}</p>
-                    <div class="chips">{w.advice.items.map((s) => <span class="chip chip-item">{s}</span>)}</div>
-                  </div>
-                )}
-              </div>
-            )}
-            <p class="weather-updated">{labels.updated} {w.updatedAt && new Intl.DateTimeFormat(en ? 'en-GB' : 'es-AR', {dateStyle:'short', timeStyle:'short', timeZone:'America/Argentina/Buenos_Aires'}).format(new Date(w.updatedAt))}. {en ? 'The response may be cached for ten minutes.' : 'La respuesta puede reutilizarse durante diez minutos.'}</p>
-          </div>
-        </div>
-      </>
-    ) : (
-      <p class="weather-unavailable">{labels.unavailable}</p>
-    )
-  }
-  <p class="weather-source">{en ? 'Model estimate for the square’s coordinates, not a measurement inside it. Source:' : 'Estimación para las coordenadas de la plaza, no una medición dentro del paseo. Fuente:'} <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://www.smn.gob.ar/">{en ? 'Check official weather warnings' : 'Consultar alertas oficiales'}</a>.</p>
+  <p class="weather-unavailable">
+    {en ? 'Choose Córdoba, Córdoba on the national weather service’s website to see the local forecast before you visit.' : 'Elegí Córdoba, Córdoba en el sitio del Servicio Meteorológico Nacional para consultar el pronóstico local antes de tu visita.'}
+  </p>
+  <p class="weather-source">
+    <a href="https://www.argentina.gob.ar/smn">{en ? 'Official forecast · Servicio Meteorológico Nacional' : 'Pronóstico oficial · Servicio Meteorológico Nacional'}</a>
+  </p>
 </section>

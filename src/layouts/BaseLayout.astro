@@ -21,6 +21,8 @@ const schema = {
 const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faqItems.map(({question,answer})=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))};
 ---
 <!doctype html><html lang={locale === 'en' ? 'en' : 'es-AR'}><head>
+<meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+<template data-adsense-disabled><script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script></template>
 <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content={description} /><meta name="theme-color" content="#17382E" />
 <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'} /><link rel="canonical" href={canonical} />
 {!noindex && <><link rel="alternate" hreflang="es" href={new URL(esPath,site).href} />{enHreflang && <link rel="alternate" hreflang="en" href={new URL(enPath,site).href} />}<link rel="alternate" hreflang="x-default" href={new URL(esPath,site).href} /></>}
