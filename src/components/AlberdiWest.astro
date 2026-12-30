@@ -85,6 +85,14 @@ const alt = en ? 'From Plaza Colón, west to Aguaducho and La Calera, north to t
       <section><h2>{en ? 'Before leaving Alberdi' : 'Antes de salir de Alberdi'}</h2>
         <p>{en ? 'In summer start early, pack water and check the forecast. After rain choose paved Aguaducho over dirt trails. Save a map and your pickup point offline. Confirm card payment with the driver and carry some pesos.' : 'En verano salí temprano, llevá agua y revisá el pronóstico. Tras la lluvia elegí el piso firme de Aguaducho. Guardá el mapa y el punto de regreso sin conexión. Confirmá con el chofer si acepta tarjeta y llevá algunos pesos.'}</p>
         <p>{en ? 'Check entry documents for your nationality. Keep copies of your passport, itinerary and insurance separate. Pack a suitable plug adapter and charge your phone. Ask before photographing people.' : 'Revisá la documentación de ingreso según tu nacionalidad. Guardá aparte copias de pasaporte, itinerario y seguro. Llevá un adaptador adecuado y cargá el celular. Pedí permiso antes de fotografiar personas.'}</p>
+        <aside class="west-stay" aria-labelledby="west-stay-title">
+          <h3 id="west-stay-title">{en ? 'Optional overnight stay before your route' : 'Alojamiento opcional para la noche anterior'}</h3>
+          <p>{en ? 'If you arrive in Córdoba the day before an early start, Howard Johnson by Wyndham Córdoba La Cañada is at Av. Figueroa Alcorta 20, Córdoba, Argentina. Trip.com lists it about 820 m from Plaza Colón and 210 m from La Cañada. Check your route to the square before heading out.' : 'Si llegás a Córdoba el día anterior a una salida temprano, el Howard Johnson by Wyndham Córdoba La Cañada está en Av. Figueroa Alcorta 20, Córdoba, Argentina. Trip.com lo ubica a unos 820 m de Plaza Colón y a 210 m de La Cañada. Revisá el trayecto hasta la plaza antes de salir.'}</p>
+          <p>{en ? 'Check the price, availability, check-in times and cancellation terms for your dates on Trip.com. Plaza Colón and the self-guided route are free to explore without a hotel booking.' : 'Consultá en Trip.com el precio, la disponibilidad, los horarios de ingreso y las condiciones de cancelación para tus fechas. Podés visitar Plaza Colón y seguir la ruta por tu cuenta gratis y sin reservar alojamiento.'}</p>
+          <p id="west-stay-disclosure">{en ? 'Affiliate link. This guide may earn a commission if you book through it. The link opens Trip.com.' : 'Enlace de afiliado. Esta guía puede recibir una comisión si reservás a través del enlace. El enlace te lleva a Trip.com.'}</p>
+          <a class="west-stay-cta" href={"https://hk.trip.com/hotels/detail/?cityId=3854&hotelId=3105393&Allianceid=7974128&SID=339471581&trip_sub1=&trip_sub3=D22932835"} rel="sponsored" aria-describedby="west-stay-disclosure">{en ? 'Check hotel prices on Trip.com' : 'Consultar precios del hotel en Trip.com'}</a>
+          <p class="west-stay-privacy"><a href={base + '/privacy-policy/#affiliate-links'}>{en ? 'How this guide handles affiliate links' : 'Cómo trata esta guía los enlaces de afiliados'}</a></p>
+        </aside>
         <a href={base+'/#weather'}>{en ? 'Weather' : 'Clima'}</a> · <a href="https://cordoba.gob.ar/contacto/">{en ? 'Police' : 'Policía'} 911</a>
       </section>
       <section id="faq"><h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
@@ -111,4 +119,9 @@ const alt = en ? 'From Plaza Colón, west to Aguaducho and La Calera, north to t
   .west li{margin-block:1.5rem}
   .ref{margin-right:1rem;display:inline-block}
   .west summary{cursor:pointer;padding-block:.8rem;font-weight:800}
+  .west-stay{margin-top:1.5rem;padding:1rem;border:1px solid var(--line);border-radius:12px;background:#f5f0e5;color:#17382e}
+  .west a.west-stay-cta{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:min(100%, 322px);min-height:64px;padding:.5rem 1rem;border-radius:8px;background:#17382e;color:#fff;font-size:18px;font-weight:800;line-height:1.25;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+  .west a.west-stay-cta:hover{background:#245648;text-decoration:underline}
+  .west-stay-privacy{margin-bottom:0}
+  @media (max-width:600px){.west a.west-stay-cta{width:100%}}
 </style>
