@@ -25,6 +25,16 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  if (/^\/(?:en\/)?rutas\/west-cordoba-from-alberdi(?:\/|\.html|\/index\.html)?$/.test(url.pathname)) {
+    event.respondWith(fetch(request, { cache: 'no-store' }).catch(() =>
+      new Response('Offline / Sin conexión.', {
+        status: 503,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' }
+      })
+    ));
+    return;
+  }
+
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)

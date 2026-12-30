@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import routes from '../data/alberdi-west.json';
+interface Props { locale: 'es' | 'en' }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const base = en ? '/en' : '';
+const title = en ? 'West Córdoba map | Five trips from Plaza Colón, Alberdi' : 'Mapa del oeste de Córdoba | Cinco rutas desde Plaza Colón';
+const description = en ? 'Choose a walk or half-day drive from Alberdi. Compare five routes with stops, travel times and access tips from the Suquía to La Calera.' : 'Elegí una caminata o una salida en auto desde Alberdi. Compará cinco rutas con paradas, tiempos y accesos desde el Suquía hasta La Calera.';
+const faqItems = (en ? [
+ ['Which walk fits into two hours?', 'Take Aguaducho and stay outdoors. If you have only an hour, start at the statue and arrange a ride back from La Rioja.'],
+ ['Can I follow the river without a car?', 'Yes. Start on the Alberdi side of the island and walk east to Avellaneda. A taxi to the first stop saves time. Check crossings on the day.'],
+ ['Is the nature trip an 18 km walk?', 'No. The city lists 18 km for its cycling circuit. Here you cross the street at the garden and take a car to the reserve for the short trail.'],
+ ['Which route works with a pushchair?', 'Choose Chateau and stay near one entrance and play area. Check surfaces at the gate and skip the elevated path if access is difficult.']
+] : [
+ ['¿Qué caminata entra en dos horas?', 'Elegí Aguaducho y hacé el recorrido exterior. Si solo tenés una hora, empezá en la escultura y coordiná un regreso en auto desde La Rioja.'],
+ ['¿Se puede recorrer el río sin auto?', 'Sí. Salí del lado de Alberdi de la isla y caminá al este hasta Avellaneda. Un taxi hasta la primera parada ahorra tiempo. Revisá los cruces ese día.'],
+ ['¿La ruta de naturaleza exige caminar 18 km?', 'No. Los 18 km corresponden al circuito municipal en bici. Acá cruzás la calle frente al jardín y vas en auto a la reserva para hacer el sendero corto.'],
+ ['¿Qué ruta conviene con cochecito?', 'Elegí el Chateau y quedate cerca de un ingreso y un sector de juegos. Consultá el estado del piso en la entrada y omití la pasarela si el acceso se complica.']
+]).map(([question,answer]) => ({question,answer}));
+const stopName = (stop: { name: string; english?: string }) => en && stop.english ? stop.english : stop.name;
+const alt = en ? 'From Plaza Colón, west to Aguaducho and La Calera, north to the Suquía and northwest to the parks.' : 'Desde Plaza Colón, al oeste hacia Aguaducho y La Calera, al norte al Suquía y al noroeste a los parques.';
+---
+<BaseLayout {title} {description} {locale} {faqItems}>
+  <SiteHeader {locale} />
+  <main id="content" class="visitor-guide">
+    <article class="section-wrap west">
+      <a href={base + '/'}>← Plaza Colón · Alberdi</a>
+      <h1>{en ? 'West from Plaza Colón · Five routes through Alberdi and beyond' : 'Al oeste desde Plaza Colón · Cinco rutas por Alberdi y más allá'}</h1>
+      <p>{en ? 'Pick one outing from the square. Walk into student history or follow the river for a couple of hours. With a morning free, compare native woodland with the botanical garden, take children to Chateau or drive into the hills.' : 'Elegí una salida desde la plaza. En un par de horas podés seguir las huellas estudiantiles o caminar junto al río. Con una mañana libre, compará el bosque con el jardín botánico, llevá a los chicos al Chateau o manejá hacia las sierras.'}</p>
+      <p>{en ? 'Times are planning estimates for a return trip from the square, including breaks. Each stop lists travel first, then time there. Check traffic, gates and opening times before leaving.' : 'Los tiempos son estimaciones de ida y vuelta desde la plaza con pausas. Cada parada indica primero el traslado y después la visita. Revisá tránsito, accesos y horarios antes de salir.'}</p>
+      <figure>
+        <figcaption>{en ? 'Orientation sketch · Not to scale. Scroll sideways for the stop list or use the links below.' : 'Croquis orientativo sin escala. Deslizá hacia los costados para ver las paradas o usá los enlaces de abajo.'}</figcaption>
+        <div class="paper" role="region" aria-label={alt} tabindex="0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="660" height="880" viewBox="0 0 660 880" role="img" aria-labelledby="westTitle westDesc">
+            <title id="westTitle">{title}</title><desc id="westDesc">{alt}</desc>
+            <rect width="660" height="880" rx="20" fill="#f4eddc"/>
+            <g fill="#17382e" font-size="16" font-weight="700">
+              <text x="26" y="38" font-size="22">Córdoba · Alberdi</text>
+              <path d="M28 157l48-75 23 34 30-53 50 94Z" fill="#e5ce9e" stroke="#85570e" stroke-width="2"/>
+              <path d="M200 178Q260 55 322 96T460 132Q539 89 655 166" fill="none" stroke="#9ec8ce" stroke-width="12"/>
+              <path d="M622 82V38l-8 19 8-5 8 5-8-19" stroke="#17382e" stroke-width="2"/><text x="615" y="30">N</text>
+              <g fill="none" stroke-width="4" stroke-dasharray="8 6">
+                <path stroke={routes[4].color} d="M555 210Q315 266 75 181"/>
+                <path stroke={routes[0].color} d="M555 210L430 195"/>
+                <path stroke={routes[1].color} d="M555 210Q400 124 250 62"/>
+                <path stroke={routes[2].color} d="M555 210L501 122Q551 108 595 145"/>
+                <path stroke={routes[3].color} d="M555 210Q395 176 354 87"/>
+              </g>
+              <circle cx="555" cy="210" r="7"/><text x="497" y="243">Plaza Colón</text>
+              <text x="44" y="180">5 · La Calera</text><text x="314" y="201">1 · Aguaducho</text>
+              <text x="204" y="57">2 · Reserva</text><text x="334" y="77">4 · Chateau</text><text x="476" y="100">3 · Suquía</text>
+              {routes.map((route,i) => <g transform={'translate(0 '+(262+i*122)+')'}>
+                <path d="M22 0H638" stroke="#d2c6ab"/>
+                <text x="26" y="27" fill={route.color} font-size="18">{i+1} · {route[locale]}</text>
+                <text x="628" y="27" text-anchor="end">{route.time}</text>
+                <path d={route.stops.length===4?'M29 50Q260 39 509 50':'M29 50Q240 39 449 50'} stroke={route.color} fill="none" stroke-width="3" stroke-dasharray="6 5"/>
+                {route.stops.map((stop,j) => <g>
+                  <circle cx={29+j*(route.stops.length===4?160:210)} cy={j===0||j===route.stops.length-1?50:45} r="7" fill={route.color}/>
+                  <text x={16+j*(route.stops.length===4?160:210)} y="79" font-size="15">
+                    {j+1}. {stopName(stop).split(' ').slice(0,stop.name==='Puente Avellaneda'?1:2).join(' ')}
+                    <tspan x={16+j*(route.stops.length===4?160:210)} dy="22">{stopName(stop).split(' ').slice(stop.name==='Puente Avellaneda'?1:2).join(' ')}</tspan>
+                  </text>
+                </g>)}
+              </g>)}
+            </g>
+          </svg>
+        </div>
+      </figure>
+      <nav aria-label={en ? 'Route index' : 'Índice de rutas'}>
+        {routes.map((route,i) => <a href={'#r'+i} style={{borderColor:route.color}}><strong>{i+1} · {route[locale]} · {route.time}</strong><br/>{route.stops.map(stopName).join(' → ')}</a>)}
+      </nav>
+      {routes.map((route,i) => <section id={'r'+i}>
+        <h2 style={{color:route.color}}>{i+1} · {route[locale]}</h2>
+        <p><strong>{route.time}</strong> · {en ? route.ten : route.tes}</p>
+        <ol>{route.stops.map(stop => <li>
+          <h3>{stop.slug ? <a href={base+'/alrededores/'+stop.slug+'/'}>{stopName(stop)}</a> : stopName(stop)}</h3>
+          <strong>{en ? 'Travel' : 'Traslado'} {stop.move} min · {en ? 'Visit' : 'Visita'} {stop.stay} min</strong>
+          <p>{stop[locale]}</p>
+        </li>)}</ol>
+        <p>{en ? 'Local information' : 'Información local'} · {route.links.map(([label,url]) => <a class="ref" href={url}>{en && label==='Reserva' ? 'Reserve' : en && label==='Circuito 9' ? 'Circuit 9' : label}</a>)}</p>
+      </section>)}
+      <section><h2>{en ? 'Before leaving Alberdi' : 'Antes de salir de Alberdi'}</h2>
+        <p>{en ? 'In summer start early, pack water and check the forecast. After rain choose paved Aguaducho over dirt trails. Save a map and your pickup point offline. Confirm card payment with the driver and carry some pesos.' : 'En verano salí temprano, llevá agua y revisá el pronóstico. Tras la lluvia elegí el piso firme de Aguaducho. Guardá el mapa y el punto de regreso sin conexión. Confirmá con el chofer si acepta tarjeta y llevá algunos pesos.'}</p>
+        <p>{en ? 'Check entry documents for your nationality. Keep copies of your passport, itinerary and insurance separate. Pack a suitable plug adapter and charge your phone. Ask before photographing people.' : 'Revisá la documentación de ingreso según tu nacionalidad. Guardá aparte copias de pasaporte, itinerario y seguro. Llevá un adaptador adecuado y cargá el celular. Pedí permiso antes de fotografiar personas.'}</p>
+        <a href={base+'/#weather'}>{en ? 'Weather' : 'Clima'}</a> · <a href="https://cordoba.gob.ar/contacto/">{en ? 'Police' : 'Policía'} 911</a>
+      </section>
+      <section id="faq"><h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
+        {faqItems.map(({question,answer}) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+      </section>
+    </article>
+  </main>
+  <SiteFooter {locale}/>
+</BaseLayout>
+<style>
+  .west{max-width:850px;margin:auto;padding-block:3rem;overflow-wrap:anywhere;font-size:17px;line-height:1.65}
+  .west h1{font-size:clamp(34px,6vw,68px);line-height:1.05;margin-top:1.2rem}
+  .west h2{font-size:clamp(28px,4vw,42px);line-height:1.15}
+  .west h3{font-size:22px;margin-bottom:.3rem}
+  .west figure{margin:2rem 0}
+  .west figcaption{font-size:16px;margin-bottom:.8rem}
+  .paper{max-width:100%;overflow-x:auto}
+  .paper svg{display:block;min-width:660px;max-width:none;height:880px;font-family:Arial,sans-serif}
+  .west nav a{display:block;border-left:4px solid;padding:.65rem 1rem;margin-bottom:.8rem;background:#f5f0e5}
+  .west a{text-decoration:underline;text-underline-offset:3px}
+  .west :focus-visible{outline:3px solid #195b82;outline-offset:3px}
+  .west section{scroll-margin-top:10rem;border-top:1px solid var(--line);margin-top:2rem;padding-top:2rem}
+  .west ol{padding-left:1.5rem}
+  .west li{margin-block:1.5rem}
+  .ref{margin-right:1rem;display:inline-block}
+  .west summary{cursor:pointer;padding-block:.8rem;font-weight:800}
+</style>

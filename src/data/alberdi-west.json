@@ -1,0 +1,232 @@
+[
+  {
+    "color": "#893d27",
+    "es": "Aguaducho · Memoria barrial",
+    "en": "Aguaducho · Neighbourhood history",
+    "time": "1½–2 h",
+    "tes": "Para quienes disfrutan de la historia a pie. Salí a media mañana por Colón hacia el oeste y seguí el pasaje hacia La Rioja. Si querés entrar a la Casa, consultá primero la agenda de la UNC. Con la sala cerrada, dedicá más tiempo a los murales. Volvé a la plaza a pie en 20–30 min.",
+    "ten": "For a history walk, head west along Colón in mid-morning and follow the passage towards La Rioja. Check the university programme before planning an indoor visit. If the house is closed, spend longer with the murals. Allow 20–30 min to walk back to the square.",
+    "stops": [
+      {
+        "name": "Chango Rodríguez",
+        "slug": "",
+        "move": "15–25",
+        "stay": "10",
+        "es": "Caminá hasta Colón y Aguaducho. Buscá la escultura del músico en la esquina, a la vista desde la vereda, sin entrada.",
+        "en": "Walk to Colón and Aguaducho. Look for the musician’s statue on the corner, freely visible from the pavement."
+      },
+      {
+        "name": "Pasaje de la Reforma",
+        "slug": "",
+        "move": "1–3",
+        "stay": "15–20",
+        "es": "Entrá a pie al tramo peatonal. Seguí las imágenes sobre la vida estudiantil hacia el norte. El paseo es público y sin reserva.",
+        "en": "Walk into the pedestrian passage. Follow the images of student life northwards. The public walk needs no booking."
+      },
+      {
+        "name": "Casa de la Reforma",
+        "slug": "museo-casa-reforma",
+        "move": "2–5",
+        "stay": "15–25",
+        "es": "Cruzá a pie por La Rioja al final del pasaje. Mirá la fachada desde la calle y ubicá allí la historia de 1918. Confirmá admisión y turnos si entrás.",
+        "en": "Cross on foot at La Rioja at the end of the passage. Take in the façade from the street and place the events of 1918 in their neighbourhood. Check admission and slots for entry."
+      }
+    ],
+    "links": [
+      [
+        "Pasaje de la Reforma",
+        "https://turismo.cordoba.gob.ar/pasaje-de-la-reforma/"
+      ],
+      [
+        "UNC",
+        "https://www.unc.edu.ar/sobre-la-unc/programa-de-museos-promu"
+      ]
+    ]
+  },
+  {
+    "color": "#215a40",
+    "es": "Del jardín al bosque nativo",
+    "en": "From garden to native woodland",
+    "time": "3–4 h",
+    "tes": "Para observar plantas y aves por la mañana. Combiná dos visitas a pie con un traslado al noroeste. La vuelta en auto desde la reserva lleva unos 30–50 min. Si vas en taxi, acordá la recogida al llegar. Consultá los cupos de actividades antes de contar con guía.",
+    "ten": "For morning plant and bird watching, combine two walks with a ride northwest. Allow 30–50 min by car back from the reserve. If using a taxi, arrange pickup on arrival. Check activity capacity before counting on a guide.",
+    "stops": [
+      {
+        "name": "Jardín Botánico",
+        "slug": "jardin-botanico",
+        "move": "20–35",
+        "stay": "40–55",
+        "es": "En taxi o auto a Francisco Yunyent 5491. Entrada libre. Empezá por la flora nativa y elegí una hoja que puedas reconocer después sin arrancarla.",
+        "en": "Drive or take a taxi to Francisco Yunyent 5491. Entry is free. Start with native plants and choose a leaf shape to recognise later without picking it."
+      },
+      {
+        "name": "Universidad Libre del Ambiente",
+        "slug": "",
+        "move": "5–10",
+        "stay": "10–15",
+        "es": "Cruzá a pie por un cruce habilitado al frente del jardín. Identificá la sede de educación ambiental desde la calle. Para un taller hace falta consultar la inscripción.",
+        "en": "Use a marked crossing to walk opposite the garden. Spot the environmental education centre from the street. Check enrolment for any workshop."
+      },
+      {
+        "name": "Reserva Urbana San Martín",
+        "slug": "",
+        "move": "15–30",
+        "stay": "35–50",
+        "es": "En auto al acceso de visitantes detrás de Feriar. Preguntá por el sendero corto y sus condiciones de ingreso. Hacé una pausa en silencio para oír las aves. El circuito largo suma más de dos horas.",
+        "en": "Drive to the visitor entrance behind Feriar. Ask about the short trail and access conditions. Stop quietly to listen for birds. The longer circuit adds over two hours."
+      }
+    ],
+    "links": [
+      [
+        "Jardín Botánico",
+        "https://ambiente.cordoba.gob.ar/botanico/"
+      ],
+      [
+        "Circuito 9",
+        "https://turismo.cordoba.gob.ar/circuito-no9-jardin-botanico-hasta-reserva-san-martin/"
+      ],
+      [
+        "Reserva",
+        "https://cordoba.gob.ar/reserva-san-martin-bosques-nativos-ciudad/"
+      ]
+    ]
+  },
+  {
+    "color": "#195b82",
+    "es": "Suquía · Desde la isla hacia el este",
+    "en": "Suquía · East from the island",
+    "time": "2–2½ h",
+    "tes": "Córdoba es mediterránea. Para fotografiar el agua, seguí la Costanera de Alberdi con luz de tarde y terminá antes de oscurecer. Son vistas públicas sin reserva. Si hay crecida o cortes, dejá la ribera para otro día. Calculá 15–25 min a pie de vuelta por Avellaneda.",
+    "ten": "Inland Córdoba has a riverfront. For water photos, follow the Alberdi bank in afternoon light and finish before dusk. These public views need no booking. If water is high or access is closed, save the river for another day. Allow 15–25 min to walk back along Avellaneda.",
+    "stops": [
+      {
+        "name": "Isla de los Patos",
+        "slug": "isla-de-los-patos",
+        "move": "10–20",
+        "stay": "20–30",
+        "es": "En taxi al acceso del lado de Alberdi. Mirá cómo se divide el cauce desde la pasarela si está habilitada y volvé a la misma margen.",
+        "en": "Take a taxi to the Alberdi entrance. Look for the split in the river from the footbridge if open and return to the same bank."
+      },
+      {
+        "name": "Puente Santa Fe",
+        "slug": "",
+        "move": "15–25",
+        "stay": "10–15",
+        "es": "Seguí a pie por la senda costera hacia el este. Usá el puente como marco para una foto desde la ribera, sin cruzar el río.",
+        "en": "Walk east along the riverside path. Frame a picture with the bridge from the bank and stay on this side of the river."
+      },
+      {
+        "name": "Plaza de la Música",
+        "slug": "plaza-de-la-musica",
+        "move": "5–10",
+        "stay": "10–15",
+        "es": "Caminá hasta el frente del complejo y compará la escala del edificio con el río. Para un espectáculo se consulta entrada aparte.",
+        "en": "Walk to the front of the complex and compare the scale of the building with the river. Shows have separate ticket arrangements."
+      },
+      {
+        "name": "Puente Avellaneda",
+        "slug": "",
+        "move": "5–12",
+        "stay": "10",
+        "es": "Avanzá a pie hasta la cabecera del lado de Alberdi. Buscá la vista río arriba desde la vereda antes de girar al sur.",
+        "en": "Walk to the Alberdi end of the bridge. Look upstream from the pavement before turning south."
+      }
+    ],
+    "links": [
+      [
+        "Costanera del Suquía",
+        "https://cordoba.gob.ar/este-sabado-trekking-urbano-cultural-por-la-costanera-del-rio-suquia/"
+      ]
+    ]
+  },
+  {
+    "color": "#774478",
+    "es": "Chateau · Una mañana en familia",
+    "en": "Chateau · A family morning",
+    "time": "2½–3½ h",
+    "tes": "Para chicos que necesitan alternar movimiento y descanso. Elegí una entrada del Parque del Chateau y guardá su ubicación. Consultá accesos al llegar. El recorrido exterior no requiere reservar una muestra. Dejá 25–45 min para volver en auto y evitá la salida de eventos en el Kempes.",
+    "ten": "For children who like to alternate play and rest. Pick one entrance to Parque del Chateau and save its location. Check access on arrival. The outdoor plan needs no exhibition booking. Leave 25–45 min for the drive back and avoid the end of events at the Kempes.",
+    "stops": [
+      {
+        "name": "Chateau Carreras",
+        "slug": "",
+        "move": "25–45",
+        "stay": "15–20",
+        "es": "Llegá en auto o taxi al parque y caminá al edificio central. Busquen la torre de la campana desde afuera. Consultá al Centro de Arte si quieren entrar.",
+        "en": "Take a car or taxi to the park and walk to the central building. Spot the bell tower from outside. Ask the art centre about admission if going in."
+      },
+      {
+        "name": "Puente peatonal elevado",
+        "slug": "",
+        "move": "5–15",
+        "stay": "15–20",
+        "es": "Seguí a pie los carteles hacia la pasarela del parque. Comparen las hojas a la altura de las copas. Si el paso está cerrado, sigan por el bosque a nivel del suelo.",
+        "en": "Follow park signs on foot to the elevated walkway. Compare leaves at canopy height. If the crossing is closed, stay on the ground through the woods.",
+        "english": "Elevated walkway"
+      },
+      {
+        "name": "Juegos del Parque del Chateau",
+        "slug": "",
+        "move": "5–15",
+        "stay": "30–45",
+        "es": "De regreso a pie, elegí el área de juegos más próxima a tu salida. Revisá la edad indicada y hacé la pausa de agua antes de salir del parque.",
+        "en": "On foot back towards your exit, choose the nearest play area. Check posted age guidance and take a water break before leaving the park.",
+        "english": "Parque del Chateau playground"
+      }
+    ],
+    "links": [
+      [
+        "Parque del Chateau",
+        "https://cordobaturismo.gov.ar/experiencias/parque-del-chateau/"
+      ],
+      [
+        "Chateau Carreras",
+        "https://turismo.cordoba.gob.ar/circuito-no9-jardin-botanico-hasta-reserva-san-martin/"
+      ]
+    ]
+  },
+  {
+    "color": "#85570e",
+    "es": "La Calera · Oficios de las sierras",
+    "en": "La Calera · Work in the foothills",
+    "time": "4–5½ h",
+    "tes": "Media jornada en auto desde Alberdi para entender cómo se aprovechaba el agua en las Sierras Chicas. Salí temprano y coordiná primero la visita a Molet con EPEC. Reservá 50–80 min para volver a Córdoba y tiempo para comer. Si no hay visita, acortá la salida en La Calera.",
+    "ten": "A morning drive from Alberdi to see how people harnessed water in the Sierras Chicas. Start early and arrange the Molet visit with EPEC first. Budget 50–80 min back to Córdoba plus time for lunch. If tours are unavailable, finish early in La Calera.",
+    "stops": [
+      {
+        "name": "Capilla Vieja",
+        "slug": "",
+        "move": "35–55",
+        "stay": "15–20",
+        "es": "En auto por el corredor de la E55 a La Calera. Empezá por el exterior de la capilla de 1727 desde la vía pública. Respetá los oficios si abre.",
+        "en": "Drive along the E55 corridor to La Calera. Start with a street view of the 1727 chapel. Respect services if it is open."
+      },
+      {
+        "name": "Molino Doble",
+        "slug": "",
+        "move": "5–15",
+        "stay": "20–25",
+        "es": "Seguí a pie por calles habilitadas al molino de 1776. Buscá desde afuera las huellas de la molienda. Preguntá en turismo local antes de prever acceso interior.",
+        "en": "Continue on foot along open streets to the 1776 mill. Look for traces of milling from outside. Ask local tourism staff about access before planning to go inside."
+      },
+      {
+        "name": "Museo Usina Molet",
+        "slug": "",
+        "move": "25–45",
+        "stay": "45–60",
+        "es": "Volvé al auto y seguí la E55 hasta el km 22. La visita guiada gratuita explica el paso de la fuerza del agua a la electricidad. Confirmá el horario antes de salir.",
+        "en": "Return to the car and take the E55 to km 22. The free guided visit traces how water power becomes electricity. Confirm the time before leaving."
+      }
+    ],
+    "links": [
+      [
+        "La Calera",
+        "https://cordobaturismo.gov.ar/localidades/la-calera/"
+      ],
+      [
+        "EPEC · Molet",
+        "https://web.epec.com.ar/molet/contactos.html"
+      ]
+    ]
+  }
+]
